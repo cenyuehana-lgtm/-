@@ -1,0 +1,9 @@
+{
+  "A": "A_asset_showcase.png",
+  "B": "B_assets/",
+  "C": [
+    "C_reassembled_scene_768x512.png",
+    "C_reassembled_scene_2x.png"
+  ],
+  "source_generation": "Built-in image generation used only for isolated source sprites; all delivered files were cleaned, standardized, split and assembled deterministically."
+}

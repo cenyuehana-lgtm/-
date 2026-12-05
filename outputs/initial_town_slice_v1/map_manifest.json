@@ -1,0 +1,1945 @@
+{
+  "pack": "山野食记 初始小镇连续切片 V1",
+  "logical_viewport": [
+    768,
+    512
+  ],
+  "map_size": [
+    1792,
+    1152
+  ],
+  "tile_base": [
+    32,
+    32
+  ],
+  "source_policy": "V3 buildings + V4 environment independent assets; no generated whole-scene background",
+  "zones": {
+    "central_plaza_town_hall": [
+      500,
+      120,
+      1120,
+      720
+    ],
+    "commercial_street": [
+      1080,
+      260,
+      1792,
+      750
+    ],
+    "player_home": [
+      0,
+      220,
+      620,
+      760
+    ],
+    "wild_entrance_riverbank": [
+      0,
+      700,
+      1792,
+      1152
+    ]
+  },
+  "camera_crops": {
+    "B_viewport_central_plaza.png": [
+      478,
+      170,
+      768,
+      512
+    ],
+    "B_viewport_commercial_street.png": [
+      1024,
+      250,
+      768,
+      512
+    ],
+    "B_viewport_player_home.png": [
+      0,
+      230,
+      768,
+      512
+    ],
+    "B_viewport_wild_river.png": [
+      450,
+      640,
+      768,
+      512
+    ]
+  },
+  "walkable_spine": [
+    [
+      305,
+      690
+    ],
+    [
+      500,
+      625
+    ],
+    [
+      650,
+      625
+    ],
+    [
+      862,
+      690
+    ],
+    [
+      1100,
+      642
+    ],
+    [
+      1580,
+      642
+    ],
+    [
+      862,
+      900
+    ],
+    [
+      860,
+      1000
+    ]
+  ],
+  "building_footprints": {
+    "town_hall": [
+      680,
+      330,
+      1044,
+      412
+    ],
+    "restaurant_bakery": [
+      1075,
+      485,
+      1425,
+      558
+    ],
+    "tailor_shop": [
+      1410,
+      505,
+      1750,
+      578
+    ],
+    "player_residence": [
+      125,
+      530,
+      485,
+      613
+    ]
+  },
+  "placements": [
+    {
+      "asset": "water_calm",
+      "category": "water_cliff",
+      "anchor": [
+        700,
+        936
+      ],
+      "bbox": [
+        604,
+        793,
+        796,
+        937
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "water_flow",
+      "category": "water_cliff",
+      "anchor": [
+        1228,
+        936
+      ],
+      "bbox": [
+        1132,
+        793,
+        1324,
+        937
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "water_calm",
+      "category": "water_cliff",
+      "anchor": [
+        1756,
+        936
+      ],
+      "bbox": [
+        1660,
+        793,
+        1852,
+        937
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "water_flow",
+      "category": "water_cliff",
+      "anchor": [
+        964,
+        1052
+      ],
+      "bbox": [
+        868,
+        909,
+        1060,
+        1053
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "water_calm",
+      "category": "water_cliff",
+      "anchor": [
+        1492,
+        1052
+      ],
+      "bbox": [
+        1396,
+        909,
+        1588,
+        1053
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "water_flow",
+      "category": "water_cliff",
+      "anchor": [
+        876,
+        1168
+      ],
+      "bbox": [
+        780,
+        1025,
+        972,
+        1169
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "water_calm",
+      "category": "water_cliff",
+      "anchor": [
+        1404,
+        1168
+      ],
+      "bbox": [
+        1308,
+        1025,
+        1500,
+        1169
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "water_flow",
+      "category": "water_cliff",
+      "anchor": [
+        1932,
+        1168
+      ],
+      "bbox": [
+        1836,
+        1025,
+        2028,
+        1169
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bank_natural_straight",
+      "category": "water_cliff",
+      "anchor": [
+        690,
+        846
+      ],
+      "bbox": [
+        594,
+        703,
+        786,
+        847
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bank_rock_straight",
+      "category": "water_cliff",
+      "anchor": [
+        846,
+        856
+      ],
+      "bbox": [
+        750,
+        713,
+        942,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "bank_natural_outer",
+      "category": "water_cliff",
+      "anchor": [
+        1002,
+        846
+      ],
+      "bbox": [
+        906,
+        703,
+        1098,
+        847
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "bank_rock_curve",
+      "category": "water_cliff",
+      "anchor": [
+        1158,
+        856
+      ],
+      "bbox": [
+        1062,
+        713,
+        1254,
+        857
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bank_natural_straight",
+      "category": "water_cliff",
+      "anchor": [
+        1314,
+        846
+      ],
+      "bbox": [
+        1218,
+        703,
+        1410,
+        847
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "bank_rock_straight",
+      "category": "water_cliff",
+      "anchor": [
+        1470,
+        856
+      ],
+      "bbox": [
+        1374,
+        713,
+        1566,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "bank_natural_outer",
+      "category": "water_cliff",
+      "anchor": [
+        1626,
+        846
+      ],
+      "bbox": [
+        1530,
+        703,
+        1722,
+        847
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bank_rock_curve",
+      "category": "water_cliff",
+      "anchor": [
+        1782,
+        856
+      ],
+      "bbox": [
+        1686,
+        713,
+        1878,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "waterfall_lip",
+      "category": "water_cliff",
+      "anchor": [
+        1665,
+        872
+      ],
+      "bbox": [
+        1569,
+        729,
+        1761,
+        873
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "waterfall_body",
+      "category": "water_cliff",
+      "anchor": [
+        1665,
+        1035
+      ],
+      "bbox": [
+        1585,
+        844,
+        1745,
+        1036
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "waterfall_base",
+      "category": "water_cliff",
+      "anchor": [
+        1665,
+        1130
+      ],
+      "bbox": [
+        1569,
+        987,
+        1761,
+        1131
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "cliff_end",
+      "category": "water_cliff",
+      "anchor": [
+        100,
+        856
+      ],
+      "bbox": [
+        4,
+        681,
+        196,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "cliff_straight",
+      "category": "water_cliff",
+      "anchor": [
+        252,
+        856
+      ],
+      "bbox": [
+        156,
+        681,
+        348,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "cliff_straight",
+      "category": "water_cliff",
+      "anchor": [
+        404,
+        856
+      ],
+      "bbox": [
+        308,
+        681,
+        500,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "cliff_straight",
+      "category": "water_cliff",
+      "anchor": [
+        556,
+        856
+      ],
+      "bbox": [
+        460,
+        681,
+        652,
+        857
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "cliff_end",
+      "category": "water_cliff",
+      "anchor": [
+        708,
+        856
+      ],
+      "bbox": [
+        612,
+        681,
+        804,
+        857
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stairs_rustic",
+      "category": "water_cliff",
+      "anchor": [
+        520,
+        872
+      ],
+      "bbox": [
+        432,
+        713,
+        608,
+        873
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "earth_ledge",
+      "category": "water_cliff",
+      "anchor": [
+        280,
+        770
+      ],
+      "bbox": [
+        192,
+        611,
+        368,
+        771
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        650,
+        452
+      ],
+      "bbox": [
+        586,
+        325,
+        714,
+        453
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        758,
+        452
+      ],
+      "bbox": [
+        694,
+        325,
+        822,
+        453
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        866,
+        452
+      ],
+      "bbox": [
+        802,
+        325,
+        930,
+        453
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        974,
+        452
+      ],
+      "bbox": [
+        910,
+        325,
+        1038,
+        453
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        1082,
+        452
+      ],
+      "bbox": [
+        1018,
+        325,
+        1146,
+        453
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        650,
+        556
+      ],
+      "bbox": [
+        586,
+        429,
+        714,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        758,
+        556
+      ],
+      "bbox": [
+        694,
+        429,
+        822,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        866,
+        556
+      ],
+      "bbox": [
+        802,
+        429,
+        930,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        974,
+        556
+      ],
+      "bbox": [
+        910,
+        429,
+        1038,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        1082,
+        556
+      ],
+      "bbox": [
+        1018,
+        429,
+        1146,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        650,
+        660
+      ],
+      "bbox": [
+        586,
+        533,
+        714,
+        661
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        758,
+        660
+      ],
+      "bbox": [
+        694,
+        533,
+        822,
+        661
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        866,
+        660
+      ],
+      "bbox": [
+        802,
+        533,
+        930,
+        661
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        974,
+        660
+      ],
+      "bbox": [
+        910,
+        533,
+        1038,
+        661
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_plaza",
+      "category": "terrain",
+      "anchor": [
+        1082,
+        660
+      ],
+      "bbox": [
+        1018,
+        533,
+        1146,
+        661
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1110,
+        642
+      ],
+      "bbox": [
+        1046,
+        515,
+        1174,
+        643
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1214,
+        642
+      ],
+      "bbox": [
+        1150,
+        515,
+        1278,
+        643
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1318,
+        642
+      ],
+      "bbox": [
+        1254,
+        515,
+        1382,
+        643
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1422,
+        642
+      ],
+      "bbox": [
+        1358,
+        515,
+        1486,
+        643
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1526,
+        642
+      ],
+      "bbox": [
+        1462,
+        515,
+        1590,
+        643
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1630,
+        642
+      ],
+      "bbox": [
+        1566,
+        515,
+        1694,
+        643
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_horizontal",
+      "category": "terrain",
+      "anchor": [
+        1734,
+        642
+      ],
+      "bbox": [
+        1670,
+        515,
+        1798,
+        643
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_vertical",
+      "category": "terrain",
+      "anchor": [
+        860,
+        690
+      ],
+      "bbox": [
+        796,
+        563,
+        924,
+        691
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_vertical",
+      "category": "terrain",
+      "anchor": [
+        860,
+        786
+      ],
+      "bbox": [
+        796,
+        659,
+        924,
+        787
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_vertical",
+      "category": "terrain",
+      "anchor": [
+        860,
+        882
+      ],
+      "bbox": [
+        796,
+        755,
+        924,
+        883
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        620,
+        642
+      ],
+      "bbox": [
+        556,
+        515,
+        684,
+        643
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        1105,
+        642
+      ],
+      "bbox": [
+        1041,
+        515,
+        1169,
+        643
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "dirt_vertical",
+      "category": "terrain",
+      "anchor": [
+        390,
+        650
+      ],
+      "bbox": [
+        326,
+        523,
+        454,
+        651
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "dirt_curve",
+      "category": "terrain",
+      "anchor": [
+        420,
+        600
+      ],
+      "bbox": [
+        356,
+        473,
+        484,
+        601
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "dirt_horizontal",
+      "category": "terrain",
+      "anchor": [
+        485,
+        610
+      ],
+      "bbox": [
+        421,
+        483,
+        549,
+        611
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "dirt_horizontal",
+      "category": "terrain",
+      "anchor": [
+        565,
+        620
+      ],
+      "bbox": [
+        501,
+        493,
+        629,
+        621
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "dirt_t",
+      "category": "terrain",
+      "anchor": [
+        635,
+        625
+      ],
+      "bbox": [
+        571,
+        498,
+        699,
+        626
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "dirt_vertical",
+      "category": "terrain",
+      "anchor": [
+        660,
+        705
+      ],
+      "bbox": [
+        596,
+        578,
+        724,
+        706
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "dirt_curve",
+      "category": "terrain",
+      "anchor": [
+        657,
+        790
+      ],
+      "bbox": [
+        593,
+        663,
+        721,
+        791
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "dirt_horizontal",
+      "category": "terrain",
+      "anchor": [
+        590,
+        805
+      ],
+      "bbox": [
+        526,
+        678,
+        654,
+        806
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "edge_grass_dirt_inner",
+      "category": "terrain",
+      "anchor": [
+        335,
+        692
+      ],
+      "bbox": [
+        271,
+        581,
+        399,
+        693
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "edge_grass_dirt_inner",
+      "category": "terrain",
+      "anchor": [
+        515,
+        650
+      ],
+      "bbox": [
+        451,
+        539,
+        579,
+        651
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "edge_grass_dirt_inner",
+      "category": "terrain",
+      "anchor": [
+        620,
+        735
+      ],
+      "bbox": [
+        556,
+        624,
+        684,
+        736
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "edge_grass_dirt_inner",
+      "category": "terrain",
+      "anchor": [
+        735,
+        692
+      ],
+      "bbox": [
+        671,
+        581,
+        799,
+        693
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stepping_stones",
+      "category": "terrain",
+      "anchor": [
+        455,
+        748
+      ],
+      "bbox": [
+        391,
+        637,
+        519,
+        749
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        780,
+        400
+      ],
+      "bbox": [
+        716,
+        273,
+        844,
+        401
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "mixed_soil_grass",
+      "category": "terrain",
+      "anchor": [
+        944,
+        400
+      ],
+      "bbox": [
+        880,
+        289,
+        1008,
+        401
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        1175,
+        556
+      ],
+      "bbox": [
+        1111,
+        429,
+        1239,
+        557
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "mixed_soil_grass",
+      "category": "terrain",
+      "anchor": [
+        1345,
+        556
+      ],
+      "bbox": [
+        1281,
+        445,
+        1409,
+        557
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        1500,
+        576
+      ],
+      "bbox": [
+        1436,
+        449,
+        1564,
+        577
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "mixed_soil_grass",
+      "category": "terrain",
+      "anchor": [
+        1660,
+        576
+      ],
+      "bbox": [
+        1596,
+        465,
+        1724,
+        577
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "stone_to_grass",
+      "category": "terrain",
+      "anchor": [
+        225,
+        608
+      ],
+      "bbox": [
+        161,
+        481,
+        289,
+        609
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "mixed_soil_grass",
+      "category": "terrain",
+      "anchor": [
+        395,
+        608
+      ],
+      "bbox": [
+        331,
+        497,
+        459,
+        609
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "town_hall",
+      "category": "building_v3",
+      "anchor": [
+        862,
+        408
+      ],
+      "bbox": [
+        654,
+        57,
+        1070,
+        409
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "restaurant_bakery",
+      "category": "building_v3",
+      "anchor": [
+        1250,
+        555
+      ],
+      "bbox": [
+        1042,
+        236,
+        1458,
+        556
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tailor_shop",
+      "category": "building_v3",
+      "anchor": [
+        1580,
+        575
+      ],
+      "bbox": [
+        1388,
+        256,
+        1772,
+        576
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "player_residence",
+      "category": "building_v3",
+      "anchor": [
+        305,
+        610
+      ],
+      "bbox": [
+        97,
+        275,
+        513,
+        611
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "anchor": [
+        682,
+        596
+      ],
+      "bbox": [
+        602,
+        437,
+        762,
+        597
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "anchor": [
+        1040,
+        596
+      ],
+      "bbox": [
+        960,
+        437,
+        1120,
+        597
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "fountain_round",
+      "category": "facilities",
+      "anchor": [
+        862,
+        610
+      ],
+      "bbox": [
+        782,
+        451,
+        942,
+        611
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "anchor": [
+        690,
+        677
+      ],
+      "bbox": [
+        610,
+        518,
+        770,
+        678
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "anchor": [
+        1035,
+        677
+      ],
+      "bbox": [
+        955,
+        518,
+        1115,
+        678
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "flowerbed_formal",
+      "category": "facilities",
+      "anchor": [
+        735,
+        655
+      ],
+      "bbox": [
+        655,
+        496,
+        815,
+        656
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "flowerbed_formal",
+      "category": "facilities",
+      "anchor": [
+        990,
+        655
+      ],
+      "bbox": [
+        910,
+        496,
+        1070,
+        656
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "pergola_vine",
+      "category": "facilities",
+      "anchor": [
+        505,
+        520
+      ],
+      "bbox": [
+        409,
+        329,
+        601,
+        521
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "fence_gate",
+      "category": "facilities",
+      "anchor": [
+        305,
+        690
+      ],
+      "bbox": [
+        209,
+        531,
+        401,
+        691
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "anchor": [
+        145,
+        682
+      ],
+      "bbox": [
+        49,
+        523,
+        241,
+        683
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "anchor": [
+        465,
+        682
+      ],
+      "bbox": [
+        369,
+        523,
+        561,
+        683
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "bridge_stone",
+      "category": "facilities",
+      "anchor": [
+        860,
+        1000
+      ],
+      "bbox": [
+        748,
+        841,
+        972,
+        1001
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "platform_small",
+      "category": "facilities",
+      "anchor": [
+        1260,
+        1005
+      ],
+      "bbox": [
+        1148,
+        846,
+        1372,
+        1006
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "railing_stonewood",
+      "category": "facilities",
+      "anchor": [
+        1450,
+        860
+      ],
+      "bbox": [
+        1354,
+        701,
+        1546,
+        861
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "gazebo_timber",
+      "category": "facilities",
+      "anchor": [
+        1515,
+        820
+      ],
+      "bbox": [
+        1419,
+        629,
+        1611,
+        821
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_broad_mature",
+      "category": "vegetation",
+      "anchor": [
+        90,
+        370
+      ],
+      "bbox": [
+        -6,
+        147,
+        186,
+        371
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_pink_blossom",
+      "category": "vegetation",
+      "anchor": [
+        520,
+        320
+      ],
+      "bbox": [
+        424,
+        97,
+        616,
+        321
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_slender_elm",
+      "category": "vegetation",
+      "anchor": [
+        1120,
+        280
+      ],
+      "bbox": [
+        1048,
+        57,
+        1192,
+        281
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_conifer",
+      "category": "vegetation",
+      "anchor": [
+        1740,
+        350
+      ],
+      "bbox": [
+        1652,
+        127,
+        1828,
+        351
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_fruit_red",
+      "category": "vegetation",
+      "anchor": [
+        520,
+        785
+      ],
+      "bbox": [
+        424,
+        562,
+        616,
+        786
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_broad_mature",
+      "category": "vegetation",
+      "anchor": [
+        180,
+        850
+      ],
+      "bbox": [
+        84,
+        627,
+        276,
+        851
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "tree_conifer",
+      "category": "vegetation",
+      "anchor": [
+        370,
+        900
+      ],
+      "bbox": [
+        282,
+        677,
+        458,
+        901
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_slender_elm",
+      "category": "vegetation",
+      "anchor": [
+        615,
+        930
+      ],
+      "bbox": [
+        543,
+        707,
+        687,
+        931
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "tree_pink_blossom",
+      "category": "vegetation",
+      "anchor": [
+        1740,
+        775
+      ],
+      "bbox": [
+        1644,
+        552,
+        1836,
+        776
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "tree_conifer",
+      "category": "vegetation",
+      "anchor": [
+        1080,
+        875
+      ],
+      "bbox": [
+        992,
+        652,
+        1168,
+        876
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "shrub_hydrangea",
+      "category": "vegetation",
+      "anchor": [
+        1070,
+        625
+      ],
+      "bbox": [
+        998,
+        482,
+        1142,
+        626
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "shrub_round",
+      "category": "vegetation",
+      "anchor": [
+        1120,
+        640
+      ],
+      "bbox": [
+        1048,
+        497,
+        1192,
+        641
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "shrub_airy",
+      "category": "vegetation",
+      "anchor": [
+        470,
+        690
+      ],
+      "bbox": [
+        398,
+        547,
+        542,
+        691
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "shrub_herb",
+      "category": "vegetation",
+      "anchor": [
+        385,
+        735
+      ],
+      "bbox": [
+        313,
+        592,
+        457,
+        736
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "shrub_round",
+      "category": "vegetation",
+      "anchor": [
+        1350,
+        830
+      ],
+      "bbox": [
+        1278,
+        687,
+        1422,
+        831
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "shrub_hydrangea",
+      "category": "vegetation",
+      "anchor": [
+        1560,
+        850
+      ],
+      "bbox": [
+        1488,
+        707,
+        1632,
+        851
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "flowers_white",
+      "category": "vegetation",
+      "anchor": [
+        570,
+        715
+      ],
+      "bbox": [
+        506,
+        612,
+        634,
+        716
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "flowers_lupine",
+      "category": "vegetation",
+      "anchor": [
+        610,
+        830
+      ],
+      "bbox": [
+        546,
+        727,
+        674,
+        831
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "flowers_yellow",
+      "category": "vegetation",
+      "anchor": [
+        1140,
+        745
+      ],
+      "bbox": [
+        1076,
+        642,
+        1204,
+        746
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "flowers_pink_mixed",
+      "category": "vegetation",
+      "anchor": [
+        1450,
+        735
+      ],
+      "bbox": [
+        1386,
+        632,
+        1514,
+        736
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "grass_ornamental",
+      "category": "vegetation",
+      "anchor": [
+        760,
+        860
+      ],
+      "bbox": [
+        696,
+        757,
+        824,
+        861
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "rock_mossy",
+      "category": "vegetation",
+      "anchor": [
+        710,
+        875
+      ],
+      "bbox": [
+        646,
+        772,
+        774,
+        876
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "rock_cluster",
+      "category": "vegetation",
+      "anchor": [
+        1160,
+        855
+      ],
+      "bbox": [
+        1096,
+        752,
+        1224,
+        856
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "rock_broad_warm",
+      "category": "vegetation",
+      "anchor": [
+        1590,
+        900
+      ],
+      "bbox": [
+        1526,
+        797,
+        1654,
+        901
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "rock_pebbles",
+      "category": "vegetation",
+      "anchor": [
+        990,
+        790
+      ],
+      "bbox": [
+        926,
+        687,
+        1054,
+        791
+      ],
+      "flip_x": true
+    },
+    {
+      "asset": "player_48x64",
+      "category": "character",
+      "anchor": [
+        860,
+        749
+      ],
+      "bbox": [
+        836,
+        686,
+        884,
+        750
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_broad_mature",
+      "category": "vegetation",
+      "anchor": [
+        42,
+        850
+      ],
+      "bbox": [
+        -54,
+        627,
+        138,
+        851
+      ],
+      "flip_x": false
+    },
+    {
+      "asset": "tree_conifer",
+      "category": "vegetation",
+      "anchor": [
+        1760,
+        850
+      ],
+      "bbox": [
+        1672,
+        627,
+        1848,
+        851
+      ],
+      "flip_x": true
+    }
+  ]
+}

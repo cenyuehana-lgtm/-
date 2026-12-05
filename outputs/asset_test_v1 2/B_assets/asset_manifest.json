@@ -1,0 +1,104 @@
+{
+  "version": "asset-test-v1",
+  "logical_viewport": [
+    768,
+    512
+  ],
+  "base_tile": [
+    32,
+    32
+  ],
+  "character_frame": [
+    48,
+    64
+  ],
+  "character_sheet": {
+    "columns": 6,
+    "rows": 4,
+    "direction_rows": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "frame_columns": [
+      "idle_a",
+      "idle_b",
+      "walk_1",
+      "walk_2",
+      "walk_3",
+      "walk_4"
+    ],
+    "foot_anchor": [
+      24,
+      61
+    ]
+  },
+  "rendering": {
+    "scale_filter": "nearest-neighbor",
+    "light_direction": "top-left",
+    "object_sort": "ground-anchor-y",
+    "foreground_overlays": true
+  },
+  "building_anchors": {
+    "residence": [
+      133,
+      223
+    ],
+    "shop": [
+      116,
+      207
+    ]
+  },
+  "object_anchors": {
+    "tree_broad": [
+      48,
+      93
+    ],
+    "tree_tall": [
+      44,
+      123
+    ],
+    "tree_blossom": [
+      52,
+      98
+    ],
+    "shrub_round": [
+      32,
+      47
+    ],
+    "shrub_flower": [
+      32,
+      44
+    ],
+    "wildflowers": [
+      24,
+      31
+    ],
+    "rock_gray": [
+      32,
+      35
+    ],
+    "rock_warm": [
+      32,
+      37
+    ],
+    "bridge_wood": [
+      48,
+      99
+    ],
+    "fence_wood": [
+      48,
+      40
+    ],
+    "lamp_post": [
+      20,
+      95
+    ],
+    "flower_box": [
+      32,
+      47
+    ]
+  },
+  "note": "C_reassembled_scene uses only PNG files from B_assets; no generated full-scene image was used."
+}

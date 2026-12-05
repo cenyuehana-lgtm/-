@@ -1,0 +1,438 @@
+{
+  "pack": "山野食记 第二批建筑测试资产 v2",
+  "tile_reference": [
+    32,
+    32
+  ],
+  "logical_view_reference": [
+    768,
+    512
+  ],
+  "lighting": "top-left daylight",
+  "anchor_rule": "bottom-center; ground anchor participates in dynamic depth sorting",
+  "buildings": [
+    {
+      "id": "player_residence",
+      "name_zh": "玩家住宅",
+      "file": "B_buildings/player_residence.png",
+      "canvas": [
+        288,
+        224
+      ],
+      "anchor": [
+        144,
+        223
+      ],
+      "suggested_footprint": [
+        224,
+        76
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "resident_house_2f",
+      "name_zh": "双层居民住宅",
+      "file": "B_buildings/resident_house_2f.png",
+      "canvas": [
+        224,
+        272
+      ],
+      "anchor": [
+        112,
+        271
+      ],
+      "suggested_footprint": [
+        160,
+        70
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "grocery_store",
+      "name_zh": "食材杂货店",
+      "file": "B_buildings/grocery_store.png",
+      "canvas": [
+        320,
+        216
+      ],
+      "anchor": [
+        160,
+        215
+      ],
+      "suggested_footprint": [
+        256,
+        68
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "restaurant_workshop",
+      "name_zh": "餐厅及料理工坊",
+      "file": "B_buildings/restaurant_workshop.png",
+      "canvas": [
+        352,
+        248
+      ],
+      "anchor": [
+        176,
+        247
+      ],
+      "suggested_footprint": [
+        288,
+        84
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "tailor_workshop",
+      "name_zh": "裁缝店及制衣工坊",
+      "file": "B_buildings/tailor_workshop.png",
+      "canvas": [
+        232,
+        280
+      ],
+      "anchor": [
+        116,
+        279
+      ],
+      "suggested_footprint": [
+        176,
+        72
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "pottery_workshop",
+      "name_zh": "陶艺及餐具工坊",
+      "file": "B_buildings/pottery_workshop.png",
+      "canvas": [
+        336,
+        232
+      ],
+      "anchor": [
+        168,
+        231
+      ],
+      "suggested_footprint": [
+        272,
+        78
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "carpentry_workshop",
+      "name_zh": "木工及家具工坊",
+      "file": "B_buildings/carpentry_workshop.png",
+      "canvas": [
+        352,
+        232
+      ],
+      "anchor": [
+        176,
+        231
+      ],
+      "suggested_footprint": [
+        288,
+        78
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "herb_shop",
+      "name_zh": "草药店",
+      "file": "B_buildings/herb_shop.png",
+      "canvas": [
+        248,
+        232
+      ],
+      "anchor": [
+        124,
+        231
+      ],
+      "suggested_footprint": [
+        184,
+        68
+      ],
+      "view": "fixed elevated top-down 3/4"
+    },
+    {
+      "id": "town_hall",
+      "name_zh": "市政厅",
+      "file": "B_buildings/town_hall.png",
+      "canvas": [
+        384,
+        304
+      ],
+      "anchor": [
+        192,
+        303
+      ],
+      "suggested_footprint": [
+        320,
+        92
+      ],
+      "view": "fixed elevated top-down 3/4"
+    }
+  ],
+  "components": [
+    {
+      "id": "roof_gable_terracotta",
+      "name_zh": "陶瓦山墙顶",
+      "file": "B_components/roof_gable_terracotta.png",
+      "size": [
+        123,
+        104
+      ],
+      "anchor": [
+        61,
+        103
+      ]
+    },
+    {
+      "id": "roof_hip_blue",
+      "name_zh": "蓝灰屋顶转角",
+      "file": "B_components/roof_hip_blue.png",
+      "size": [
+        128,
+        90
+      ],
+      "anchor": [
+        64,
+        89
+      ]
+    },
+    {
+      "id": "roof_curve_green",
+      "name_zh": "绿釉弧形屋顶",
+      "file": "B_components/roof_curve_green.png",
+      "size": [
+        128,
+        95
+      ],
+      "anchor": [
+        64,
+        94
+      ]
+    },
+    {
+      "id": "wall_timber_bay",
+      "name_zh": "木构墙体单元",
+      "file": "B_components/wall_timber_bay.png",
+      "size": [
+        96,
+        104
+      ],
+      "anchor": [
+        48,
+        103
+      ]
+    },
+    {
+      "id": "foundation_stone",
+      "name_zh": "石基础单元",
+      "file": "B_components/foundation_stone.png",
+      "size": [
+        128,
+        56
+      ],
+      "anchor": [
+        64,
+        55
+      ]
+    },
+    {
+      "id": "porch_timber",
+      "name_zh": "木门廊",
+      "file": "B_components/porch_timber.png",
+      "size": [
+        97,
+        104
+      ],
+      "anchor": [
+        48,
+        103
+      ]
+    },
+    {
+      "id": "door_arch",
+      "name_zh": "拱形住宅门",
+      "file": "B_components/door_arch.png",
+      "size": [
+        96,
+        104
+      ],
+      "anchor": [
+        48,
+        103
+      ]
+    },
+    {
+      "id": "door_commercial_double",
+      "name_zh": "商业双开门",
+      "file": "B_components/door_commercial_double.png",
+      "size": [
+        109,
+        104
+      ],
+      "anchor": [
+        54,
+        103
+      ]
+    },
+    {
+      "id": "window_display",
+      "name_zh": "展示橱窗",
+      "file": "B_components/window_display.png",
+      "size": [
+        109,
+        104
+      ],
+      "anchor": [
+        54,
+        103
+      ]
+    },
+    {
+      "id": "awning_striped",
+      "name_zh": "条纹雨棚",
+      "file": "B_components/awning_striped.png",
+      "size": [
+        128,
+        78
+      ],
+      "anchor": [
+        64,
+        77
+      ]
+    },
+    {
+      "id": "window_dormer",
+      "name_zh": "老虎窗",
+      "file": "B_components/window_dormer.png",
+      "size": [
+        128,
+        95
+      ],
+      "anchor": [
+        64,
+        94
+      ]
+    },
+    {
+      "id": "stairs_stone",
+      "name_zh": "石质台阶",
+      "file": "B_components/stairs_stone.png",
+      "size": [
+        113,
+        104
+      ],
+      "anchor": [
+        56,
+        103
+      ]
+    },
+    {
+      "id": "chimney_kitchen",
+      "name_zh": "料理烟囱",
+      "file": "B_components/chimney_kitchen.png",
+      "size": [
+        103,
+        104
+      ],
+      "anchor": [
+        51,
+        103
+      ]
+    },
+    {
+      "id": "kiln_pottery",
+      "name_zh": "陶艺窑炉",
+      "file": "B_components/kiln_pottery.png",
+      "size": [
+        93,
+        104
+      ],
+      "anchor": [
+        46,
+        103
+      ]
+    },
+    {
+      "id": "flower_windowbox",
+      "name_zh": "窗台花箱",
+      "file": "B_components/flower_windowbox.png",
+      "size": [
+        128,
+        83
+      ],
+      "anchor": [
+        64,
+        82
+      ]
+    },
+    {
+      "id": "display_produce",
+      "name_zh": "食材陈列箱",
+      "file": "B_components/display_produce.png",
+      "size": [
+        128,
+        72
+      ],
+      "anchor": [
+        64,
+        71
+      ]
+    },
+    {
+      "id": "rack_fabric",
+      "name_zh": "布料架",
+      "file": "B_components/rack_fabric.png",
+      "size": [
+        85,
+        104
+      ],
+      "anchor": [
+        42,
+        103
+      ]
+    },
+    {
+      "id": "rack_herbs",
+      "name_zh": "草药晾晒架",
+      "file": "B_components/rack_herbs.png",
+      "size": [
+        128,
+        77
+      ],
+      "anchor": [
+        64,
+        76
+      ]
+    }
+  ],
+  "sheets": {
+    "buildings": {
+      "file": "B_buildings_3x3_spritesheet.png",
+      "grid": [
+        3,
+        3
+      ],
+      "cell": [
+        416,
+        328
+      ]
+    },
+    "components": {
+      "file": "B_components_6x3_spritesheet.png",
+      "grid": [
+        6,
+        3
+      ],
+      "cell": [
+        144,
+        120
+      ]
+    }
+  },
+  "scene_note": "C scene is deterministically assembled from the exported building PNGs and first-batch terrain/decor sprites; it is not a generated whole-scene image."
+}

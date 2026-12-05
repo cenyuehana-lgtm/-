@@ -1,0 +1,793 @@
+{
+  "pack": "山野食记 连续地形Tileset V6",
+  "tile_size": [
+    32,
+    32
+  ],
+  "atlas_grid": [
+    8,
+    8
+  ],
+  "source": "imagegen terrain atlas used as material source, then deterministic cell extraction, border normalization and tilemap assembly",
+  "seam_policy": "center tiles border-blended on opposing edges; edge/corner/bank/cliff/stair tiles are authored as explicit transition cells",
+  "tiles": [
+    {
+      "id": "grass_center_a",
+      "file": "tiles/grass_center_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 0,
+      "tileable": true
+    },
+    {
+      "id": "grass_center_b",
+      "file": "tiles/grass_center_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 1,
+      "tileable": true
+    },
+    {
+      "id": "dirt_center_a",
+      "file": "tiles/dirt_center_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 2,
+      "tileable": true
+    },
+    {
+      "id": "dirt_center_b",
+      "file": "tiles/dirt_center_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 3,
+      "tileable": true
+    },
+    {
+      "id": "stone_center_a",
+      "file": "tiles/stone_center_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 4,
+      "tileable": true
+    },
+    {
+      "id": "stone_center_b",
+      "file": "tiles/stone_center_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 5,
+      "tileable": true
+    },
+    {
+      "id": "water_center_a",
+      "file": "tiles/water_center_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 6,
+      "tileable": true
+    },
+    {
+      "id": "water_center_b",
+      "file": "tiles/water_center_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 0,
+      "atlas_col": 7,
+      "tileable": true
+    },
+    {
+      "id": "dirt_edge_w",
+      "file": "tiles/dirt_edge_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "dirt_edge_e",
+      "file": "tiles/dirt_edge_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "dirt_edge_n",
+      "file": "tiles/dirt_edge_n.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "dirt_edge_s",
+      "file": "tiles/dirt_edge_s.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "dirt_corner_nw",
+      "file": "tiles/dirt_corner_nw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "dirt_corner_ne",
+      "file": "tiles/dirt_corner_ne.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "dirt_corner_sw",
+      "file": "tiles/dirt_corner_sw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "dirt_corner_se",
+      "file": "tiles/dirt_corner_se.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 1,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "stone_edge_w",
+      "file": "tiles/stone_edge_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "stone_edge_e",
+      "file": "tiles/stone_edge_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "stone_edge_n",
+      "file": "tiles/stone_edge_n.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "stone_edge_s",
+      "file": "tiles/stone_edge_s.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "stone_corner_nw",
+      "file": "tiles/stone_corner_nw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "stone_corner_ne",
+      "file": "tiles/stone_corner_ne.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "stone_corner_sw",
+      "file": "tiles/stone_corner_sw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "stone_corner_se",
+      "file": "tiles/stone_corner_se.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 2,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "transition_dirt_stone_w",
+      "file": "tiles/transition_dirt_stone_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "transition_dirt_stone_e",
+      "file": "tiles/transition_dirt_stone_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "transition_dirt_stone_n",
+      "file": "tiles/transition_dirt_stone_n.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "transition_dirt_stone_s",
+      "file": "tiles/transition_dirt_stone_s.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "transition_inner_nw",
+      "file": "tiles/transition_inner_nw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "transition_inner_ne",
+      "file": "tiles/transition_inner_ne.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "transition_outer_sw",
+      "file": "tiles/transition_outer_sw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "transition_outer_se",
+      "file": "tiles/transition_outer_se.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 3,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "bank_w",
+      "file": "tiles/bank_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "bank_e",
+      "file": "tiles/bank_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "bank_n",
+      "file": "tiles/bank_n.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "bank_s",
+      "file": "tiles/bank_s.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "bank_curve_nw",
+      "file": "tiles/bank_curve_nw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "bank_curve_ne",
+      "file": "tiles/bank_curve_ne.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "bank_curve_sw",
+      "file": "tiles/bank_curve_sw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "bank_curve_se",
+      "file": "tiles/bank_curve_se.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 4,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "cliff_top_w",
+      "file": "tiles/cliff_top_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "cliff_top_e",
+      "file": "tiles/cliff_top_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "cliff_face_center",
+      "file": "tiles/cliff_face_center.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "cliff_face_variant",
+      "file": "tiles/cliff_face_variant.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "cliff_outer_nw",
+      "file": "tiles/cliff_outer_nw.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "cliff_outer_ne",
+      "file": "tiles/cliff_outer_ne.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "cliff_end_w",
+      "file": "tiles/cliff_end_w.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "cliff_end_e",
+      "file": "tiles/cliff_end_e.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 5,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "stairs_01",
+      "file": "tiles/stairs_01.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 0,
+      "tileable": false
+    },
+    {
+      "id": "stairs_02",
+      "file": "tiles/stairs_02.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 1,
+      "tileable": false
+    },
+    {
+      "id": "stairs_03",
+      "file": "tiles/stairs_03.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 2,
+      "tileable": false
+    },
+    {
+      "id": "stairs_04",
+      "file": "tiles/stairs_04.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 3,
+      "tileable": false
+    },
+    {
+      "id": "stairs_05",
+      "file": "tiles/stairs_05.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 4,
+      "tileable": false
+    },
+    {
+      "id": "stairs_06",
+      "file": "tiles/stairs_06.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 5,
+      "tileable": false
+    },
+    {
+      "id": "stairs_07",
+      "file": "tiles/stairs_07.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 6,
+      "tileable": false
+    },
+    {
+      "id": "stairs_08",
+      "file": "tiles/stairs_08.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 6,
+      "atlas_col": 7,
+      "tileable": false
+    },
+    {
+      "id": "plaza_round_a",
+      "file": "tiles/plaza_round_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 0,
+      "tileable": true
+    },
+    {
+      "id": "plaza_round_b",
+      "file": "tiles/plaza_round_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 1,
+      "tileable": true
+    },
+    {
+      "id": "plaza_stone_a",
+      "file": "tiles/plaza_stone_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 2,
+      "tileable": true
+    },
+    {
+      "id": "plaza_stone_b",
+      "file": "tiles/plaza_stone_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 3,
+      "tileable": true
+    },
+    {
+      "id": "plaza_brick_a",
+      "file": "tiles/plaza_brick_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 4,
+      "tileable": true
+    },
+    {
+      "id": "plaza_brick_b",
+      "file": "tiles/plaza_brick_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 5,
+      "tileable": true
+    },
+    {
+      "id": "plaza_ring_a",
+      "file": "tiles/plaza_ring_a.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 6,
+      "tileable": true
+    },
+    {
+      "id": "plaza_ring_b",
+      "file": "tiles/plaza_ring_b.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "atlas_row": 7,
+      "atlas_col": 7,
+      "tileable": true
+    }
+  ],
+  "terrain_groups": {
+    "grass": [
+      "grass_center_a",
+      "grass_center_b"
+    ],
+    "dirt": [
+      "dirt_center_a",
+      "dirt_center_b",
+      "dirt_edge_w",
+      "dirt_edge_e",
+      "dirt_edge_n",
+      "dirt_edge_s",
+      "dirt_corner_nw",
+      "dirt_corner_ne",
+      "dirt_corner_sw",
+      "dirt_corner_se"
+    ],
+    "stone": [
+      "stone_center_a",
+      "stone_center_b",
+      "stone_edge_w",
+      "stone_edge_e",
+      "stone_edge_n",
+      "stone_edge_s",
+      "stone_corner_nw",
+      "stone_corner_ne",
+      "stone_corner_sw",
+      "stone_corner_se"
+    ],
+    "water": [
+      "water_center_a",
+      "water_center_b"
+    ],
+    "bank": [
+      "bank_w",
+      "bank_e",
+      "bank_n",
+      "bank_s",
+      "bank_curve_nw",
+      "bank_curve_ne",
+      "bank_curve_sw",
+      "bank_curve_se"
+    ],
+    "cliff": [
+      "cliff_top_w",
+      "cliff_top_e",
+      "cliff_face_center",
+      "cliff_face_variant",
+      "cliff_outer_nw",
+      "cliff_outer_ne",
+      "cliff_end_w",
+      "cliff_end_e"
+    ],
+    "stairs": [
+      "stairs_01",
+      "stairs_02",
+      "stairs_03",
+      "stairs_04",
+      "stairs_05",
+      "stairs_06",
+      "stairs_07",
+      "stairs_08"
+    ],
+    "plaza": [
+      "plaza_round_a",
+      "plaza_round_b",
+      "plaza_stone_a",
+      "plaza_stone_b",
+      "plaza_brick_a",
+      "plaza_brick_b",
+      "plaza_ring_a",
+      "plaza_ring_b"
+    ]
+  }
+}

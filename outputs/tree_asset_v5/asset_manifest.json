@@ -1,0 +1,1334 @@
+{
+  "pack": "山野食记 专项树木资产库 V5",
+  "inherits": "V4 environment asset quality, palette, perspective and top-left lighting",
+  "tree_species_count": 20,
+  "tree_sprite_count": 40,
+  "harvest_item_count": 12,
+  "fruit_tree_states": [
+    "leafy",
+    "flowering",
+    "ripe"
+  ],
+  "coordinate_rule": "sprite-local coordinates; bottom-center anchor; collision and canopy rectangles are x,y,w,h",
+  "runtime_note": "canopy occlusion uses dynamic y-sort/occlusion; trunk collision is independent from canopy alpha",
+  "trees": [
+    {
+      "id": "orange_leafy",
+      "species": "orange",
+      "name_zh": "橙子树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/orange/leafy.png",
+      "canvas": [
+        208,
+        224
+      ],
+      "anchor": [
+        104,
+        223
+      ],
+      "trunk_collision": [
+        86,
+        185,
+        37,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        196,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "orange_flowering",
+      "species": "orange",
+      "name_zh": "橙子树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/orange/flowering.png",
+      "canvas": [
+        208,
+        224
+      ],
+      "anchor": [
+        104,
+        223
+      ],
+      "trunk_collision": [
+        86,
+        185,
+        37,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        196,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "orange_ripe",
+      "species": "orange",
+      "name_zh": "橙子树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/orange/ripe.png",
+      "canvas": [
+        208,
+        224
+      ],
+      "anchor": [
+        104,
+        223
+      ],
+      "trunk_collision": [
+        86,
+        185,
+        37,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        196,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "lemon_leafy",
+      "species": "lemon",
+      "name_zh": "柠檬树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/lemon/leafy.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ],
+      "trunk_collision": [
+        79,
+        185,
+        35,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "lemon_flowering",
+      "species": "lemon",
+      "name_zh": "柠檬树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/lemon/flowering.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ],
+      "trunk_collision": [
+        79,
+        185,
+        35,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "lemon_ripe",
+      "species": "lemon",
+      "name_zh": "柠檬树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/lemon/ripe.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ],
+      "trunk_collision": [
+        79,
+        185,
+        35,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "mandarin_leafy",
+      "species": "mandarin",
+      "name_zh": "橘子树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/mandarin/leafy.png",
+      "canvas": [
+        184,
+        216
+      ],
+      "anchor": [
+        92,
+        215
+      ],
+      "trunk_collision": [
+        76,
+        178,
+        33,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "mandarin_flowering",
+      "species": "mandarin",
+      "name_zh": "橘子树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/mandarin/flowering.png",
+      "canvas": [
+        184,
+        216
+      ],
+      "anchor": [
+        92,
+        215
+      ],
+      "trunk_collision": [
+        76,
+        178,
+        33,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "mandarin_ripe",
+      "species": "mandarin",
+      "name_zh": "橘子树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/mandarin/ripe.png",
+      "canvas": [
+        184,
+        216
+      ],
+      "anchor": [
+        92,
+        215
+      ],
+      "trunk_collision": [
+        76,
+        178,
+        33,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "pear_leafy",
+      "species": "pear",
+      "name_zh": "梨树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/pear/leafy.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "pear_flowering",
+      "species": "pear",
+      "name_zh": "梨树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/pear/flowering.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "pear_ripe",
+      "species": "pear",
+      "name_zh": "梨树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/pear/ripe.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "peach_leafy",
+      "species": "peach",
+      "name_zh": "桃树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/peach/leafy.png",
+      "canvas": [
+        216,
+        216
+      ],
+      "anchor": [
+        108,
+        215
+      ],
+      "trunk_collision": [
+        89,
+        178,
+        39,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "peach_flowering",
+      "species": "peach",
+      "name_zh": "桃树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/peach/flowering.png",
+      "canvas": [
+        216,
+        216
+      ],
+      "anchor": [
+        108,
+        215
+      ],
+      "trunk_collision": [
+        89,
+        178,
+        39,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "peach_ripe",
+      "species": "peach",
+      "name_zh": "桃树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/peach/ripe.png",
+      "canvas": [
+        216,
+        216
+      ],
+      "anchor": [
+        108,
+        215
+      ],
+      "trunk_collision": [
+        89,
+        178,
+        39,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_a.png"
+    },
+    {
+      "id": "cherry_leafy",
+      "species": "cherry",
+      "name_zh": "樱桃树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/cherry/leafy.png",
+      "canvas": [
+        216,
+        224
+      ],
+      "anchor": [
+        108,
+        223
+      ],
+      "trunk_collision": [
+        89,
+        185,
+        39,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "cherry_flowering",
+      "species": "cherry",
+      "name_zh": "樱桃树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/cherry/flowering.png",
+      "canvas": [
+        216,
+        224
+      ],
+      "anchor": [
+        108,
+        223
+      ],
+      "trunk_collision": [
+        89,
+        185,
+        39,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "cherry_ripe",
+      "species": "cherry",
+      "name_zh": "樱桃树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/cherry/ripe.png",
+      "canvas": [
+        216,
+        224
+      ],
+      "anchor": [
+        108,
+        223
+      ],
+      "trunk_collision": [
+        89,
+        185,
+        39,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "pomegranate_leafy",
+      "species": "pomegranate",
+      "name_zh": "石榴树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/pomegranate/leafy.png",
+      "canvas": [
+        192,
+        216
+      ],
+      "anchor": [
+        96,
+        215
+      ],
+      "trunk_collision": [
+        79,
+        178,
+        35,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "pomegranate_flowering",
+      "species": "pomegranate",
+      "name_zh": "石榴树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/pomegranate/flowering.png",
+      "canvas": [
+        192,
+        216
+      ],
+      "anchor": [
+        96,
+        215
+      ],
+      "trunk_collision": [
+        79,
+        178,
+        35,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "pomegranate_ripe",
+      "species": "pomegranate",
+      "name_zh": "石榴树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/pomegranate/ripe.png",
+      "canvas": [
+        192,
+        216
+      ],
+      "anchor": [
+        96,
+        215
+      ],
+      "trunk_collision": [
+        79,
+        178,
+        35,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        156
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "fig_leafy",
+      "species": "fig",
+      "name_zh": "无花果树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/fig/leafy.png",
+      "canvas": [
+        216,
+        208
+      ],
+      "anchor": [
+        108,
+        207
+      ],
+      "trunk_collision": [
+        89,
+        172,
+        39,
+        33
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        150
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "fig_flowering",
+      "species": "fig",
+      "name_zh": "无花果树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/fig/flowering.png",
+      "canvas": [
+        216,
+        208
+      ],
+      "anchor": [
+        108,
+        207
+      ],
+      "trunk_collision": [
+        89,
+        172,
+        39,
+        33
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        150
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "fig_ripe",
+      "species": "fig",
+      "name_zh": "无花果树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/fig/ripe.png",
+      "canvas": [
+        216,
+        208
+      ],
+      "anchor": [
+        108,
+        207
+      ],
+      "trunk_collision": [
+        89,
+        172,
+        39,
+        33
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        150
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "persimmon_leafy",
+      "species": "persimmon",
+      "name_zh": "柿子树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/persimmon/leafy.png",
+      "canvas": [
+        200,
+        224
+      ],
+      "anchor": [
+        100,
+        223
+      ],
+      "trunk_collision": [
+        82,
+        185,
+        36,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        188,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "persimmon_flowering",
+      "species": "persimmon",
+      "name_zh": "柿子树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/persimmon/flowering.png",
+      "canvas": [
+        200,
+        224
+      ],
+      "anchor": [
+        100,
+        223
+      ],
+      "trunk_collision": [
+        82,
+        185,
+        36,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        188,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "persimmon_ripe",
+      "species": "persimmon",
+      "name_zh": "柿子树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/persimmon/ripe.png",
+      "canvas": [
+        200,
+        224
+      ],
+      "anchor": [
+        100,
+        223
+      ],
+      "trunk_collision": [
+        82,
+        185,
+        36,
+        36
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        188,
+        161
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "olive_leafy",
+      "species": "olive",
+      "name_zh": "橄榄树",
+      "category": "fruit",
+      "state": "leafy",
+      "file": "B_trees/fruit/olive/leafy.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "olive_flowering",
+      "species": "olive",
+      "name_zh": "橄榄树",
+      "category": "fruit",
+      "state": "flowering",
+      "file": "B_trees/fruit/olive/flowering.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "olive_ripe",
+      "species": "olive",
+      "name_zh": "橄榄树",
+      "category": "fruit",
+      "state": "ripe",
+      "file": "B_trees/fruit/olive/ripe.png",
+      "canvas": [
+        184,
+        232
+      ],
+      "anchor": [
+        92,
+        231
+      ],
+      "trunk_collision": [
+        76,
+        192,
+        33,
+        37
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        167
+      ],
+      "source_atlas": "source_atlases/fruit_group_b.png"
+    },
+    {
+      "id": "chestnut",
+      "species": "chestnut",
+      "name_zh": "栗子树",
+      "category": "nut",
+      "state": null,
+      "file": "B_trees/nut/chestnut.png",
+      "canvas": [
+        232,
+        248
+      ],
+      "anchor": [
+        116,
+        247
+      ],
+      "trunk_collision": [
+        95,
+        205,
+        42,
+        40
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        220,
+        179
+      ],
+      "source_atlas": "source_atlases/tree_group_c.png"
+    },
+    {
+      "id": "walnut",
+      "species": "walnut",
+      "name_zh": "核桃树",
+      "category": "nut",
+      "state": null,
+      "file": "B_trees/nut/walnut.png",
+      "canvas": [
+        232,
+        248
+      ],
+      "anchor": [
+        116,
+        247
+      ],
+      "trunk_collision": [
+        95,
+        205,
+        42,
+        40
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        220,
+        179
+      ],
+      "source_atlas": "source_atlases/tree_group_c.png"
+    },
+    {
+      "id": "weeping_willow",
+      "species": "weeping_willow",
+      "name_zh": "垂柳",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/weeping_willow.png",
+      "canvas": [
+        248,
+        280
+      ],
+      "anchor": [
+        124,
+        279
+      ],
+      "trunk_collision": [
+        104,
+        232,
+        40,
+        45
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        236,
+        202
+      ],
+      "source_atlas": "source_atlases/tree_group_c.png"
+    },
+    {
+      "id": "ginkgo",
+      "species": "ginkgo",
+      "name_zh": "银杏",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/ginkgo.png",
+      "canvas": [
+        208,
+        264
+      ],
+      "anchor": [
+        104,
+        263
+      ],
+      "trunk_collision": [
+        88,
+        219,
+        33,
+        42
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        196,
+        190
+      ],
+      "source_atlas": "source_atlases/tree_group_c.png"
+    },
+    {
+      "id": "red_maple",
+      "species": "red_maple",
+      "name_zh": "红枫",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/red_maple.png",
+      "canvas": [
+        232,
+        248
+      ],
+      "anchor": [
+        116,
+        247
+      ],
+      "trunk_collision": [
+        98,
+        205,
+        37,
+        40
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        220,
+        179
+      ],
+      "source_atlas": "source_atlases/tree_group_c.png"
+    },
+    {
+      "id": "white_birch",
+      "species": "white_birch",
+      "name_zh": "白桦",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/white_birch.png",
+      "canvas": [
+        192,
+        264
+      ],
+      "anchor": [
+        96,
+        263
+      ],
+      "trunk_collision": [
+        81,
+        219,
+        31,
+        42
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        180,
+        190
+      ],
+      "source_atlas": "source_atlases/tree_group_d.png"
+    },
+    {
+      "id": "magnolia",
+      "species": "magnolia",
+      "name_zh": "玉兰",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/magnolia.png",
+      "canvas": [
+        232,
+        240
+      ],
+      "anchor": [
+        116,
+        239
+      ],
+      "trunk_collision": [
+        98,
+        199,
+        37,
+        38
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        220,
+        173
+      ],
+      "source_atlas": "source_atlases/tree_group_d.png"
+    },
+    {
+      "id": "osmanthus",
+      "species": "osmanthus",
+      "name_zh": "桂花",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/osmanthus.png",
+      "canvas": [
+        184,
+        216
+      ],
+      "anchor": [
+        92,
+        215
+      ],
+      "trunk_collision": [
+        78,
+        178,
+        29,
+        35
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        172,
+        156
+      ],
+      "source_atlas": "source_atlases/tree_group_d.png"
+    },
+    {
+      "id": "chinese_parasol",
+      "species": "chinese_parasol",
+      "name_zh": "梧桐",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/chinese_parasol.png",
+      "canvas": [
+        216,
+        280
+      ],
+      "anchor": [
+        108,
+        279
+      ],
+      "trunk_collision": [
+        91,
+        232,
+        35,
+        45
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        204,
+        202
+      ],
+      "source_atlas": "source_atlases/tree_group_d.png"
+    },
+    {
+      "id": "oak",
+      "species": "oak",
+      "name_zh": "橡树",
+      "category": "landscape",
+      "state": null,
+      "file": "B_trees/landscape/oak.png",
+      "canvas": [
+        280,
+        264
+      ],
+      "anchor": [
+        140,
+        263
+      ],
+      "trunk_collision": [
+        118,
+        219,
+        45,
+        42
+      ],
+      "canopy_occlusion": [
+        6,
+        4,
+        268,
+        190
+      ],
+      "source_atlas": "source_atlases/tree_group_d.png"
+    }
+  ],
+  "harvest_items": [
+    {
+      "id": "orange",
+      "name_zh": "橙子",
+      "file": "B_items/orange.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "lemon",
+      "name_zh": "柠檬",
+      "file": "B_items/lemon.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "mandarin",
+      "name_zh": "橘子",
+      "file": "B_items/mandarin.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "pear",
+      "name_zh": "梨",
+      "file": "B_items/pear.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "peach",
+      "name_zh": "桃子",
+      "file": "B_items/peach.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "cherry",
+      "name_zh": "樱桃",
+      "file": "B_items/cherry.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "pomegranate",
+      "name_zh": "石榴",
+      "file": "B_items/pomegranate.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "fig",
+      "name_zh": "无花果",
+      "file": "B_items/fig.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "persimmon",
+      "name_zh": "柿子",
+      "file": "B_items/persimmon.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "olive",
+      "name_zh": "橄榄",
+      "file": "B_items/olive.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "chestnut",
+      "name_zh": "栗子",
+      "file": "B_items/chestnut.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    },
+    {
+      "id": "walnut",
+      "name_zh": "核桃",
+      "file": "B_items/walnut.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        63
+      ]
+    }
+  ]
+}

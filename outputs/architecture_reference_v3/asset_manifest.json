@@ -1,0 +1,155 @@
+{
+  "pack": "山野食记 建筑展示表重制拆分 v3",
+  "source": "用户提供的六建筑展示表，经透明背景提取后确定性拆分",
+  "tile_reference": [
+    32,
+    32
+  ],
+  "anchor_rule": "bottom-center",
+  "buildings": [
+    {
+      "id": "greenhouse_flower_shop",
+      "name_zh": "玻璃温室及花店",
+      "original_file": "B_original_resolution/greenhouse_flower_shop.png",
+      "original_size": [
+        489,
+        424
+      ],
+      "standard_file": "B_standardized/greenhouse_flower_shop.png",
+      "standard_canvas": [
+        384,
+        320
+      ],
+      "anchor": [
+        192,
+        319
+      ],
+      "suggested_footprint": [
+        320,
+        96
+      ]
+    },
+    {
+      "id": "restaurant_bakery",
+      "name_zh": "餐厅及烘焙工坊",
+      "original_file": "B_original_resolution/restaurant_bakery.png",
+      "original_size": [
+        527,
+        462
+      ],
+      "standard_file": "B_standardized/restaurant_bakery.png",
+      "standard_canvas": [
+        416,
+        320
+      ],
+      "anchor": [
+        208,
+        319
+      ],
+      "suggested_footprint": [
+        352,
+        104
+      ]
+    },
+    {
+      "id": "tailor_shop",
+      "name_zh": "裁缝店及制衣工坊",
+      "original_file": "B_original_resolution/tailor_shop.png",
+      "original_size": [
+        504,
+        416
+      ],
+      "standard_file": "B_standardized/tailor_shop.png",
+      "standard_canvas": [
+        384,
+        320
+      ],
+      "anchor": [
+        192,
+        319
+      ],
+      "suggested_footprint": [
+        320,
+        96
+      ]
+    },
+    {
+      "id": "carpentry_workshop",
+      "name_zh": "木工及家具工坊",
+      "original_file": "B_original_resolution/carpentry_workshop.png",
+      "original_size": [
+        490,
+        381
+      ],
+      "standard_file": "B_standardized/carpentry_workshop.png",
+      "standard_canvas": [
+        416,
+        288
+      ],
+      "anchor": [
+        208,
+        287
+      ],
+      "suggested_footprint": [
+        352,
+        96
+      ]
+    },
+    {
+      "id": "pottery_workshop",
+      "name_zh": "陶艺及餐具工坊",
+      "original_file": "B_original_resolution/pottery_workshop.png",
+      "original_size": [
+        510,
+        377
+      ],
+      "standard_file": "B_standardized/pottery_workshop.png",
+      "standard_canvas": [
+        416,
+        288
+      ],
+      "anchor": [
+        208,
+        287
+      ],
+      "suggested_footprint": [
+        352,
+        96
+      ]
+    },
+    {
+      "id": "town_hall",
+      "name_zh": "市政厅",
+      "original_file": "B_original_resolution/town_hall.png",
+      "original_size": [
+        506,
+        494
+      ],
+      "standard_file": "B_standardized/town_hall.png",
+      "standard_canvas": [
+        416,
+        352
+      ],
+      "anchor": [
+        208,
+        351
+      ],
+      "suggested_footprint": [
+        352,
+        112
+      ]
+    }
+  ],
+  "sheet": {
+    "file": "B_buildings_3x2_spritesheet.png",
+    "grid": [
+      3,
+      2
+    ],
+    "cell": [
+      448,
+      368
+    ]
+  },
+  "scope": "仅包含展示表实际出现的六栋建筑，未擅自补充其他建筑类型"
+}

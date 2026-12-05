@@ -1,0 +1,1836 @@
+{
+  "pack": "山野食记 初始小镇正式拼接 V4",
+  "status": "assembled_from_independent_assets",
+  "map_size": [
+    2304,
+    1536
+  ],
+  "tile_base": [
+    32,
+    32
+  ],
+  "logical_viewport": [
+    768,
+    512
+  ],
+  "source_policy": "V3 buildings + V4 environment + V5 trees + three required residential/town additions; no whole-scene background",
+  "elevation_levels": {
+    "upper_terrace": {
+      "bounds": [
+        0,
+        0,
+        2304,
+        420
+      ],
+      "level": 2,
+      "connectors": [
+        "stairs_cliff_wide_at_790_435"
+      ]
+    },
+    "town_terrace": {
+      "bounds": [
+        0,
+        360,
+        2304,
+        1040
+      ],
+      "level": 1,
+      "connectors": [
+        "stairs_rustic_at_1020_1020",
+        "stairs_rustic_at_620_1120"
+      ]
+    },
+    "lower_valley": {
+      "bounds": [
+        0,
+        1000,
+        2304,
+        1536
+      ],
+      "level": 0,
+      "connectors": [
+        "stone_bridge",
+        "wild_path"
+      ]
+    }
+  },
+  "river": {
+    "centerline": [
+      [
+        1990,
+        430
+      ],
+      [
+        2010,
+        600
+      ],
+      [
+        1980,
+        760
+      ],
+      [
+        1930,
+        900
+      ],
+      [
+        1810,
+        1040
+      ],
+      [
+        1600,
+        1130
+      ],
+      [
+        1370,
+        1180
+      ],
+      [
+        1120,
+        1200
+      ],
+      [
+        880,
+        1270
+      ],
+      [
+        650,
+        1400
+      ],
+      [
+        460,
+        1536
+      ]
+    ],
+    "width_px": 236,
+    "source_pool": [
+      1980,
+      210
+    ],
+    "waterfall_sequence": [
+      "waterfall_lip",
+      "waterfall_body",
+      "waterfall_base"
+    ],
+    "bridge_crossings": [
+      {
+        "id": "main_stone_bridge",
+        "asset": "bridge_stone",
+        "anchor": [
+          1450,
+          1190
+        ],
+        "connects": [
+          "town_terrace",
+          "south_wild_bank"
+        ]
+      },
+      {
+        "id": "east_wood_bridge",
+        "asset": "bridge_wood",
+        "anchor": [
+          2020,
+          930
+        ],
+        "connects": [
+          "west_riverwalk",
+          "east_overlook_bank"
+        ]
+      }
+    ],
+    "no_unbridged_crossings": true
+  },
+  "roads": {
+    "central_plaza_loop": [
+      [
+        650,
+        430
+      ],
+      [
+        760,
+        360
+      ],
+      [
+        1080,
+        360
+      ],
+      [
+        1190,
+        440
+      ],
+      [
+        1170,
+        610
+      ],
+      [
+        1070,
+        690
+      ],
+      [
+        760,
+        670
+      ],
+      [
+        620,
+        560
+      ]
+    ],
+    "main_to_stone_bridge": [
+      [
+        900,
+        720
+      ],
+      [
+        1020,
+        790
+      ],
+      [
+        1180,
+        900
+      ],
+      [
+        1320,
+        1000
+      ],
+      [
+        1420,
+        1110
+      ],
+      [
+        1510,
+        1200
+      ],
+      [
+        1600,
+        1290
+      ],
+      [
+        1700,
+        1360
+      ]
+    ],
+    "residential_loop": [
+      [
+        700,
+        570
+      ],
+      [
+        590,
+        610
+      ],
+      [
+        510,
+        690
+      ],
+      [
+        430,
+        760
+      ],
+      [
+        430,
+        850
+      ],
+      [
+        560,
+        900
+      ],
+      [
+        690,
+        850
+      ]
+    ],
+    "commercial_zigzag": [
+      [
+        1070,
+        545
+      ],
+      [
+        1190,
+        560
+      ],
+      [
+        1310,
+        620
+      ],
+      [
+        1460,
+        600
+      ],
+      [
+        1600,
+        660
+      ],
+      [
+        1760,
+        620
+      ],
+      [
+        1880,
+        700
+      ]
+    ],
+    "workshop_courtyard": [
+      [
+        1150,
+        760
+      ],
+      [
+        1270,
+        790
+      ],
+      [
+        1400,
+        840
+      ],
+      [
+        1570,
+        850
+      ],
+      [
+        1730,
+        800
+      ]
+    ],
+    "river_promenade": [
+      [
+        1680,
+        700
+      ],
+      [
+        1770,
+        760
+      ],
+      [
+        1860,
+        830
+      ],
+      [
+        1930,
+        900
+      ],
+      [
+        2020,
+        930
+      ]
+    ],
+    "wild_after_bridge": [
+      [
+        1600,
+        1290
+      ],
+      [
+        1450,
+        1360
+      ],
+      [
+        1280,
+        1420
+      ],
+      [
+        1060,
+        1480
+      ],
+      [
+        820,
+        1520
+      ]
+    ],
+    "road_rule": "all water crossings use one of two bridges; no path is drawn directly across the river mask"
+  },
+  "buildings": {
+    "town_hall": {
+      "anchor": [
+        900,
+        430
+      ],
+      "entrance": [
+        900,
+        475
+      ],
+      "zone": "central_plaza"
+    },
+    "resident_house": {
+      "anchor": [
+        610,
+        440
+      ],
+      "entrance": [
+        610,
+        490
+      ],
+      "zone": "ordinary_residential"
+    },
+    "player_residence": {
+      "anchor": [
+        390,
+        760
+      ],
+      "entrance": [
+        430,
+        830
+      ],
+      "yard": [
+        120,
+        620,
+        700,
+        940
+      ],
+      "zone": "player_home"
+    },
+    "restaurant_bakery": {
+      "anchor": [
+        1180,
+        670
+      ],
+      "entrance": [
+        1180,
+        700
+      ],
+      "zone": "commercial_street"
+    },
+    "grocery_store": {
+      "anchor": [
+        1500,
+        710
+      ],
+      "entrance": [
+        1500,
+        745
+      ],
+      "zone": "commercial_street"
+    },
+    "tailor_shop": {
+      "anchor": [
+        1790,
+        730
+      ],
+      "entrance": [
+        1790,
+        770
+      ],
+      "zone": "commercial_street"
+    },
+    "greenhouse_flower_shop": {
+      "anchor": [
+        1160,
+        910
+      ],
+      "entrance": [
+        1160,
+        850
+      ],
+      "zone": "workshop_courtyard"
+    },
+    "pottery_workshop": {
+      "anchor": [
+        1450,
+        950
+      ],
+      "entrance": [
+        1450,
+        890
+      ],
+      "zone": "workshop_courtyard"
+    },
+    "carpentry_workshop": {
+      "anchor": [
+        1730,
+        980
+      ],
+      "entrance": [
+        1730,
+        910
+      ],
+      "zone": "workshop_courtyard"
+    }
+  },
+  "residential_yard": {
+    "vegetable_beds": [
+      [
+        210,
+        760
+      ],
+      [
+        355,
+        770
+      ],
+      [
+        505,
+        755
+      ]
+    ],
+    "chicken_coop": {
+      "asset": "chicken_coop",
+      "anchor": [
+        585,
+        910
+      ],
+      "connected_to": "residential_loop"
+    },
+    "private_garden": [
+      "cherry_flowering",
+      "peach_ripe",
+      "flowerbed_cottage",
+      "pergola_vine"
+    ],
+    "leisure": [
+      "bench_wood",
+      "pergola_vine"
+    ]
+  },
+  "tree_distribution": {
+    "residential_courtyard": [
+      "magnolia",
+      "osmanthus",
+      "cherry",
+      "peach",
+      "persimmon"
+    ],
+    "civic_landscape": [
+      "ginkgo",
+      "red_maple",
+      "white_birch",
+      "chinese_parasol",
+      "oak"
+    ],
+    "warm_orchard_edge": [
+      "orange",
+      "lemon",
+      "mandarin",
+      "pear",
+      "peach",
+      "cherry"
+    ],
+    "wet_riverbank": [
+      "weeping_willow"
+    ],
+    "mountain_wild_edge": [
+      "chestnut",
+      "walnut",
+      "oak"
+    ],
+    "reserved_specialty_courtyard": [
+      "fig",
+      "olive",
+      "pomegranate"
+    ]
+  },
+  "placements": [
+    {
+      "asset": "ginkgo",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/ginkgo.png",
+      "anchor": [
+        610,
+        315
+      ],
+      "bbox": [
+        506,
+        52,
+        714,
+        316
+      ],
+      "flip_x": false,
+      "zone": "civic_landscape"
+    },
+    {
+      "asset": "red_maple",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/red_maple.png",
+      "anchor": [
+        1150,
+        300
+      ],
+      "bbox": [
+        1034,
+        53,
+        1266,
+        301
+      ],
+      "flip_x": true,
+      "zone": "civic_landscape"
+    },
+    {
+      "asset": "white_birch",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/white_birch.png",
+      "anchor": [
+        1320,
+        315
+      ],
+      "bbox": [
+        1224,
+        52,
+        1416,
+        316
+      ],
+      "flip_x": false,
+      "zone": "civic_landscape"
+    },
+    {
+      "asset": "chinese_parasol",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/chinese_parasol.png",
+      "anchor": [
+        1770,
+        330
+      ],
+      "bbox": [
+        1662,
+        51,
+        1878,
+        331
+      ],
+      "flip_x": true,
+      "zone": "civic_landscape"
+    },
+    {
+      "asset": "oak",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/oak.png",
+      "anchor": [
+        2150,
+        390
+      ],
+      "bbox": [
+        2010,
+        127,
+        2290,
+        391
+      ],
+      "flip_x": false,
+      "zone": "mountain_wild_edge"
+    },
+    {
+      "asset": "orange",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/orange/ripe.png",
+      "anchor": [
+        90,
+        305
+      ],
+      "bbox": [
+        -14,
+        82,
+        194,
+        306
+      ],
+      "flip_x": false,
+      "zone": "warm_orchard_edge"
+    },
+    {
+      "asset": "lemon",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/lemon/flowering.png",
+      "anchor": [
+        290,
+        290
+      ],
+      "bbox": [
+        194,
+        67,
+        386,
+        291
+      ],
+      "flip_x": true,
+      "zone": "warm_orchard_edge"
+    },
+    {
+      "asset": "mandarin",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/mandarin/leafy.png",
+      "anchor": [
+        480,
+        290
+      ],
+      "bbox": [
+        388,
+        75,
+        572,
+        291
+      ],
+      "flip_x": false,
+      "zone": "warm_orchard_edge"
+    },
+    {
+      "asset": "pear",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/pear/leafy.png",
+      "anchor": [
+        680,
+        280
+      ],
+      "bbox": [
+        588,
+        49,
+        772,
+        281
+      ],
+      "flip_x": true,
+      "zone": "warm_orchard_edge"
+    },
+    {
+      "asset": "magnolia",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/magnolia.png",
+      "anchor": [
+        120,
+        550
+      ],
+      "bbox": [
+        4,
+        311,
+        236,
+        551
+      ],
+      "flip_x": false,
+      "zone": "residential_courtyard"
+    },
+    {
+      "asset": "osmanthus",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/osmanthus.png",
+      "anchor": [
+        660,
+        555
+      ],
+      "bbox": [
+        568,
+        340,
+        752,
+        556
+      ],
+      "flip_x": true,
+      "zone": "residential_courtyard"
+    },
+    {
+      "asset": "town_hall",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/town_hall.png",
+      "anchor": [
+        900,
+        430
+      ],
+      "bbox": [
+        692,
+        79,
+        1108,
+        431
+      ],
+      "entrance": [
+        900,
+        475
+      ],
+      "zone": "central_plaza"
+    },
+    {
+      "asset": "resident_house",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/initial_town_slice_v4/assets/buildings/resident_house.png",
+      "anchor": [
+        610,
+        440
+      ],
+      "bbox": [
+        418,
+        153,
+        802,
+        441
+      ],
+      "entrance": [
+        610,
+        490
+      ],
+      "zone": "ordinary_residential"
+    },
+    {
+      "asset": "restaurant_bakery",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/restaurant_bakery.png",
+      "anchor": [
+        1180,
+        670
+      ],
+      "bbox": [
+        972,
+        351,
+        1388,
+        671
+      ],
+      "entrance": [
+        1180,
+        700
+      ],
+      "zone": "commercial_street"
+    },
+    {
+      "asset": "grocery_store",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/initial_town_slice_v4/assets/buildings/grocery_store.png",
+      "anchor": [
+        1500,
+        710
+      ],
+      "bbox": [
+        1276,
+        391,
+        1724,
+        711
+      ],
+      "entrance": [
+        1500,
+        745
+      ],
+      "zone": "commercial_street"
+    },
+    {
+      "asset": "tailor_shop",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/tailor_shop.png",
+      "anchor": [
+        1790,
+        730
+      ],
+      "bbox": [
+        1598,
+        411,
+        1982,
+        731
+      ],
+      "entrance": [
+        1790,
+        770
+      ],
+      "zone": "commercial_street"
+    },
+    {
+      "asset": "greenhouse_flower_shop",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/greenhouse_flower_shop.png",
+      "anchor": [
+        1160,
+        910
+      ],
+      "bbox": [
+        968,
+        591,
+        1352,
+        911
+      ],
+      "entrance": [
+        1160,
+        850
+      ],
+      "zone": "workshop_courtyard"
+    },
+    {
+      "asset": "pottery_workshop",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/pottery_workshop.png",
+      "anchor": [
+        1450,
+        950
+      ],
+      "bbox": [
+        1242,
+        663,
+        1658,
+        951
+      ],
+      "entrance": [
+        1450,
+        890
+      ],
+      "zone": "workshop_courtyard"
+    },
+    {
+      "asset": "carpentry_workshop",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/architecture_reference_v3/B_standardized/carpentry_workshop.png",
+      "anchor": [
+        1730,
+        980
+      ],
+      "bbox": [
+        1522,
+        693,
+        1938,
+        981
+      ],
+      "entrance": [
+        1730,
+        910
+      ],
+      "zone": "workshop_courtyard"
+    },
+    {
+      "asset": "player_residence",
+      "category": "building",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/initial_town_slice_v1/assets/buildings/player_residence.png",
+      "anchor": [
+        390,
+        760
+      ],
+      "bbox": [
+        182,
+        425,
+        598,
+        761
+      ],
+      "entrance": [
+        430,
+        830
+      ],
+      "zone": "player_home"
+    },
+    {
+      "asset": "fence_gate",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_gate.png",
+      "anchor": [
+        430,
+        920
+      ],
+      "bbox": [
+        334,
+        761,
+        526,
+        921
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        190,
+        935
+      ],
+      "bbox": [
+        94,
+        776,
+        286,
+        936
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        340,
+        935
+      ],
+      "bbox": [
+        244,
+        776,
+        436,
+        936
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        520,
+        935
+      ],
+      "bbox": [
+        424,
+        776,
+        616,
+        936
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        640,
+        935
+      ],
+      "bbox": [
+        544,
+        776,
+        736,
+        936
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        180,
+        625
+      ],
+      "bbox": [
+        84,
+        466,
+        276,
+        626
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        340,
+        625
+      ],
+      "bbox": [
+        244,
+        466,
+        436,
+        626
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        560,
+        625
+      ],
+      "bbox": [
+        464,
+        466,
+        656,
+        626
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        650,
+        625
+      ],
+      "bbox": [
+        554,
+        466,
+        746,
+        626
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        120,
+        760
+      ],
+      "bbox": [
+        24,
+        601,
+        216,
+        761
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "fence_straight",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fence_straight.png",
+      "anchor": [
+        700,
+        760
+      ],
+      "bbox": [
+        604,
+        601,
+        796,
+        761
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_cottage",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_cottage.png",
+      "anchor": [
+        210,
+        760
+      ],
+      "bbox": [
+        130,
+        601,
+        290,
+        761
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_cottage",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_cottage.png",
+      "anchor": [
+        355,
+        770
+      ],
+      "bbox": [
+        275,
+        611,
+        435,
+        771
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_cottage",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_cottage.png",
+      "anchor": [
+        505,
+        755
+      ],
+      "bbox": [
+        425,
+        596,
+        585,
+        756
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "grass_ornamental",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/grass_ornamental.png",
+      "anchor": [
+        570,
+        700
+      ],
+      "bbox": [
+        506,
+        597,
+        634,
+        701
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bench_wood.png",
+      "anchor": [
+        270,
+        875
+      ],
+      "bbox": [
+        190,
+        716,
+        350,
+        876
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "pergola_vine",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/pergola_vine.png",
+      "anchor": [
+        545,
+        850
+      ],
+      "bbox": [
+        449,
+        659,
+        641,
+        851
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "chicken_coop",
+      "category": "building_extra",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/initial_town_slice_v4/assets/buildings/chicken_coop.png",
+      "anchor": [
+        585,
+        910
+      ],
+      "bbox": [
+        473,
+        735,
+        697,
+        911
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "fountain_round",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/fountain_round.png",
+      "anchor": [
+        900,
+        600
+      ],
+      "bbox": [
+        820,
+        441,
+        980,
+        601
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_formal",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_formal.png",
+      "anchor": [
+        760,
+        610
+      ],
+      "bbox": [
+        680,
+        451,
+        840,
+        611
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_formal",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_formal.png",
+      "anchor": [
+        1040,
+        610
+      ],
+      "bbox": [
+        960,
+        451,
+        1120,
+        611
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bench_wood.png",
+      "anchor": [
+        680,
+        550
+      ],
+      "bbox": [
+        600,
+        391,
+        760,
+        551
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bench_wood.png",
+      "anchor": [
+        1120,
+        550
+      ],
+      "bbox": [
+        1040,
+        391,
+        1200,
+        551
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        700,
+        640
+      ],
+      "bbox": [
+        620,
+        481,
+        780,
+        641
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        1080,
+        640
+      ],
+      "bbox": [
+        1000,
+        481,
+        1160,
+        641
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        1260,
+        700
+      ],
+      "bbox": [
+        1180,
+        541,
+        1340,
+        701
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        1640,
+        700
+      ],
+      "bbox": [
+        1560,
+        541,
+        1720,
+        701
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        1860,
+        700
+      ],
+      "bbox": [
+        1780,
+        541,
+        1940,
+        701
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "gazebo_timber",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/gazebo_timber.png",
+      "anchor": [
+        1000,
+        830
+      ],
+      "bbox": [
+        904,
+        639,
+        1096,
+        831
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_cottage",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_cottage.png",
+      "anchor": [
+        1050,
+        825
+      ],
+      "bbox": [
+        970,
+        666,
+        1130,
+        826
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowerbed_cottage",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/flowerbed_cottage.png",
+      "anchor": [
+        1280,
+        850
+      ],
+      "bbox": [
+        1200,
+        691,
+        1360,
+        851
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "bridge_stone",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bridge_stone.png",
+      "anchor": [
+        1450,
+        1190
+      ],
+      "bbox": [
+        1338,
+        1031,
+        1562,
+        1191
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "bridge_wood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bridge_wood.png",
+      "anchor": [
+        2020,
+        930
+      ],
+      "bbox": [
+        1908,
+        771,
+        2132,
+        931
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "platform_small",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/platform_small.png",
+      "anchor": [
+        2140,
+        770
+      ],
+      "bbox": [
+        2028,
+        611,
+        2252,
+        771
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "railing_stonewood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/railing_stonewood.png",
+      "anchor": [
+        2070,
+        930
+      ],
+      "bbox": [
+        1974,
+        771,
+        2166,
+        931
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "bench_wood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/bench_wood.png",
+      "anchor": [
+        1690,
+        790
+      ],
+      "bbox": [
+        1610,
+        631,
+        1770,
+        791
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "lamp_village",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/lamp_village.png",
+      "anchor": [
+        1760,
+        820
+      ],
+      "bbox": [
+        1680,
+        661,
+        1840,
+        821
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "railing_stonewood",
+      "category": "facilities",
+      "source": "environment_asset_v4/B_facilities/standardized/railing_stonewood.png",
+      "anchor": [
+        1880,
+        880
+      ],
+      "bbox": [
+        1784,
+        721,
+        1976,
+        881
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "rock_mossy",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/rock_mossy.png",
+      "anchor": [
+        1550,
+        1120
+      ],
+      "bbox": [
+        1486,
+        1017,
+        1614,
+        1121
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "rock_cluster",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/rock_cluster.png",
+      "anchor": [
+        1830,
+        1040
+      ],
+      "bbox": [
+        1766,
+        937,
+        1894,
+        1041
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "rock_broad_warm",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/rock_broad_warm.png",
+      "anchor": [
+        520,
+        1300
+      ],
+      "bbox": [
+        456,
+        1197,
+        584,
+        1301
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "flowers_lupine",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/flowers_lupine.png",
+      "anchor": [
+        710,
+        1310
+      ],
+      "bbox": [
+        646,
+        1207,
+        774,
+        1311
+      ],
+      "flip_x": false,
+      "zone": null
+    },
+    {
+      "asset": "grass_ornamental",
+      "category": "vegetation",
+      "source": "environment_asset_v4/B_vegetation/standardized/grass_ornamental.png",
+      "anchor": [
+        980,
+        1320
+      ],
+      "bbox": [
+        916,
+        1217,
+        1044,
+        1321
+      ],
+      "flip_x": true,
+      "zone": null
+    },
+    {
+      "asset": "cherry_flowering",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/cherry/flowering.png",
+      "anchor": [
+        230,
+        600
+      ],
+      "bbox": [
+        122,
+        377,
+        338,
+        601
+      ],
+      "flip_x": false,
+      "zone": "residential_courtyard"
+    },
+    {
+      "asset": "peach_ripe",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/peach/ripe.png",
+      "anchor": [
+        560,
+        610
+      ],
+      "bbox": [
+        452,
+        395,
+        668,
+        611
+      ],
+      "flip_x": true,
+      "zone": "residential_courtyard"
+    },
+    {
+      "asset": "persimmon_leafy",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/persimmon/leafy.png",
+      "anchor": [
+        720,
+        760
+      ],
+      "bbox": [
+        620,
+        537,
+        820,
+        761
+      ],
+      "flip_x": false,
+      "zone": "residential_courtyard"
+    },
+    {
+      "asset": "weeping_willow_west",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/weeping_willow.png",
+      "anchor": [
+        1320,
+        1110
+      ],
+      "bbox": [
+        1196,
+        831,
+        1444,
+        1111
+      ],
+      "flip_x": false,
+      "zone": "wet_riverbank"
+    },
+    {
+      "asset": "weeping_willow_east",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/weeping_willow.png",
+      "anchor": [
+        1810,
+        1080
+      ],
+      "bbox": [
+        1686,
+        801,
+        1934,
+        1081
+      ],
+      "flip_x": true,
+      "zone": "wet_riverbank"
+    },
+    {
+      "asset": "chestnut",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/nut/chestnut.png",
+      "anchor": [
+        290,
+        1210
+      ],
+      "bbox": [
+        174,
+        963,
+        406,
+        1211
+      ],
+      "flip_x": false,
+      "zone": "mountain_wild_edge"
+    },
+    {
+      "asset": "walnut",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/nut/walnut.png",
+      "anchor": [
+        570,
+        1240
+      ],
+      "bbox": [
+        454,
+        993,
+        686,
+        1241
+      ],
+      "flip_x": true,
+      "zone": "mountain_wild_edge"
+    },
+    {
+      "asset": "oak_wild",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/oak.png",
+      "anchor": [
+        2050,
+        1160
+      ],
+      "bbox": [
+        1910,
+        897,
+        2190,
+        1161
+      ],
+      "flip_x": true,
+      "zone": "mountain_wild_edge"
+    },
+    {
+      "asset": "fig_specialty",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/fig/ripe.png",
+      "anchor": [
+        2130,
+        530
+      ],
+      "bbox": [
+        2022,
+        323,
+        2238,
+        531
+      ],
+      "flip_x": false,
+      "zone": "reserved_specialty_courtyard"
+    },
+    {
+      "asset": "pomegranate_specialty",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/pomegranate/ripe.png",
+      "anchor": [
+        2180,
+        650
+      ],
+      "bbox": [
+        2084,
+        435,
+        2276,
+        651
+      ],
+      "flip_x": true,
+      "zone": "reserved_specialty_courtyard"
+    },
+    {
+      "asset": "olive_specialty",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/fruit/olive/ripe.png",
+      "anchor": [
+        2240,
+        760
+      ],
+      "bbox": [
+        2148,
+        529,
+        2332,
+        761
+      ],
+      "flip_x": false,
+      "zone": "reserved_specialty_courtyard"
+    },
+    {
+      "asset": "player_48x64",
+      "category": "character",
+      "anchor": [
+        950,
+        695
+      ],
+      "bbox": [
+        926,
+        632,
+        974,
+        696
+      ],
+      "zone": "central_plaza"
+    },
+    {
+      "asset": "oak_foreground",
+      "category": "tree_v5",
+      "source": "/Users/yeyeye/Documents/Codex/2026-12-02/gba-npc/outputs/tree_asset_v5/B_trees/landscape/oak.png",
+      "anchor": [
+        40,
+        980
+      ],
+      "bbox": [
+        -100,
+        717,
+        180,
+        981
+      ],
+      "flip_x": false,
+      "zone": "map_edge"
+    }
+  ]
+}

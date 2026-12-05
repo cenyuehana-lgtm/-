@@ -1,0 +1,473 @@
+{
+  "pack": "山野食记 初始小镇空间规划 V3",
+  "status": "spatial_design_only_no_sprite_assembly",
+  "map_size": [
+    1792,
+    1152
+  ],
+  "tile_base": [
+    32,
+    32
+  ],
+  "logical_viewport": [
+    768,
+    512
+  ],
+  "elevation": {
+    "upper_source_terrace": {
+      "level": 2,
+      "bounds": [
+        0,
+        0,
+        1792,
+        315
+      ],
+      "purpose": "upstream_pool_waterfall_source_and_overlook"
+    },
+    "town_terrace": {
+      "level": 1,
+      "bounds": [
+        0,
+        250,
+        1792,
+        740
+      ],
+      "purpose": "town_hall_plaza_commerce_residence_workshops"
+    },
+    "lower_valley": {
+      "level": 0,
+      "bounds": [
+        0,
+        690,
+        1792,
+        1152
+      ],
+      "purpose": "riverbanks_wild_entrance_bridge_approach"
+    },
+    "river_channel": {
+      "level": -1,
+      "width_px": [
+        190,
+        230
+      ],
+      "purpose": "continuous_downstream_channel"
+    },
+    "waterfall": {
+      "drop_levels": 4,
+      "source_pool": [
+        1395,
+        36,
+        1640,
+        150
+      ],
+      "lip_y": 280,
+      "base_pool_y": 420
+    }
+  },
+  "river": {
+    "centerline": [
+      [
+        1515,
+        285
+      ],
+      [
+        1560,
+        420
+      ],
+      [
+        1670,
+        520
+      ],
+      [
+        1730,
+        650
+      ],
+      [
+        1690,
+        730
+      ],
+      [
+        1500,
+        800
+      ],
+      [
+        1500,
+        900
+      ],
+      [
+        900,
+        900
+      ],
+      [
+        750,
+        980
+      ],
+      [
+        600,
+        1080
+      ],
+      [
+        500,
+        1152
+      ]
+    ],
+    "bank_rule": "bank envelope must be continuous before water surface; no isolated water sprite islands",
+    "bridge_crossings": [
+      {
+        "id": "main_bridge",
+        "footprint": [
+          1146,
+          790,
+          1254,
+          1010
+        ],
+        "connects": [
+          "town_terrace_northwest",
+          "wild_entrance_southwest"
+        ],
+        "approach_axis": "north_south"
+      }
+    ],
+    "waterfront_platforms": [
+      {
+        "id": "workshop_platform",
+        "footprint": [
+          1630,
+          740,
+          1770,
+          820
+        ],
+        "bank_contact": "east_bank_at_x_1630",
+        "rule": "must share edge with bank"
+      }
+    ]
+  },
+  "roads": {
+    "main_spine": [
+      [
+        1200,
+        1152
+      ],
+      [
+        1200,
+        1030
+      ],
+      [
+        1200,
+        790
+      ],
+      [
+        1100,
+        730
+      ],
+      [
+        1000,
+        650
+      ],
+      [
+        875,
+        625
+      ],
+      [
+        850,
+        560
+      ],
+      [
+        850,
+        430
+      ]
+    ],
+    "commercial_street": [
+      [
+        1000,
+        500
+      ],
+      [
+        1140,
+        500
+      ],
+      [
+        1320,
+        505
+      ],
+      [
+        1500,
+        520
+      ],
+      [
+        1580,
+        530
+      ]
+    ],
+    "residential_lane": [
+      [
+        650,
+        540
+      ],
+      [
+        560,
+        570
+      ],
+      [
+        490,
+        620
+      ],
+      [
+        420,
+        670
+      ],
+      [
+        350,
+        690
+      ]
+    ],
+    "wild_path": [
+      [
+        1200,
+        1010
+      ],
+      [
+        980,
+        980
+      ],
+      [
+        780,
+        930
+      ],
+      [
+        650,
+        975
+      ],
+      [
+        500,
+        1010
+      ],
+      [
+        350,
+        1000
+      ],
+      [
+        260,
+        930
+      ]
+    ],
+    "workshop_lane": [
+      [
+        1080,
+        610
+      ],
+      [
+        1180,
+        630
+      ],
+      [
+        1320,
+        660
+      ],
+      [
+        1450,
+        690
+      ],
+      [
+        1560,
+        700
+      ]
+    ],
+    "width_rules": {
+      "main_spine": 88,
+      "secondary_roads": 64,
+      "plaza_loop": 64,
+      "minimum_building_entrance_clearance": 96
+    },
+    "continuity_rule": "every paved segment must connect to plaza, bridge, building entrance, or wild exit; no decorative dead-end patches"
+  },
+  "zones": {
+    "central_plaza": [
+      570,
+      335,
+      1050,
+      615
+    ],
+    "commercial_street": [
+      1000,
+      410,
+      1750,
+      580
+    ],
+    "workshop_market": [
+      1040,
+      580,
+      1750,
+      760
+    ],
+    "player_home_yard": [
+      100,
+      450,
+      585,
+      770
+    ],
+    "wild_entrance": [
+      0,
+      760,
+      620,
+      1120
+    ],
+    "river_corridor": [
+      400,
+      250,
+      1792,
+      1152
+    ],
+    "upper_overlook": [
+      1200,
+      0,
+      1792,
+      315
+    ]
+  },
+  "buildings": {
+    "town_hall": {
+      "footprint": [
+        730,
+        285,
+        970,
+        385
+      ],
+      "entrance": [
+        850,
+        410
+      ],
+      "fronts_to": "central_plaza"
+    },
+    "restaurant_bakery": {
+      "footprint": [
+        1060,
+        430,
+        1305,
+        540
+      ],
+      "entrance": [
+        1185,
+        570
+      ],
+      "fronts_to": "commercial_street"
+    },
+    "tailor_shop": {
+      "footprint": [
+        1280,
+        445,
+        1505,
+        550
+      ],
+      "entrance": [
+        1400,
+        580
+      ],
+      "fronts_to": "commercial_street"
+    },
+    "greenhouse_flower_shop": {
+      "footprint": [
+        1040,
+        605,
+        1220,
+        700
+      ],
+      "entrance": [
+        1130,
+        600
+      ],
+      "fronts_to": "workshop_market"
+    },
+    "pottery_workshop": {
+      "footprint": [
+        1240,
+        610,
+        1410,
+        700
+      ],
+      "entrance": [
+        1320,
+        600
+      ],
+      "fronts_to": "workshop_market"
+    },
+    "carpentry_workshop": {
+      "footprint": [
+        1440,
+        620,
+        1590,
+        735
+      ],
+      "entrance": [
+        1515,
+        610
+      ],
+      "fronts_to": "workshop_market"
+    },
+    "player_residence": {
+      "footprint": [
+        235,
+        505,
+        500,
+        625
+      ],
+      "entrance": [
+        370,
+        675
+      ],
+      "yard": [
+        100,
+        450,
+        585,
+        770
+      ],
+      "fronts_to": "residential_lane"
+    }
+  },
+  "tree_distribution": {
+    "residential_courtyard": [
+      "magnolia",
+      "osmanthus",
+      "cherry",
+      "peach",
+      "persimmon"
+    ],
+    "civic_landscape": [
+      "ginkgo",
+      "red_maple",
+      "white_birch",
+      "chinese_parasol",
+      "oak"
+    ],
+    "warm_orchard_edge": [
+      "orange",
+      "lemon",
+      "mandarin",
+      "pear",
+      "peach",
+      "cherry"
+    ],
+    "wet_riverbank": [
+      "weeping_willow"
+    ],
+    "mountain_wild_edge": [
+      "chestnut",
+      "walnut",
+      "oak"
+    ],
+    "reserved_later_regions": [
+      "fig",
+      "olive",
+      "pomegranate"
+    ]
+  },
+  "assembly_gate": [
+    "confirm river centerline and bank envelope",
+    "confirm bridge endpoints touch both banks",
+    "confirm plaza is one continuous paved polygon",
+    "confirm each building entrance has a connected road",
+    "confirm residence yard is enclosed and connected",
+    "confirm waterfall source, lip, body and base pool are vertically ordered",
+    "confirm tree crowns do not overlap reserved entrances or each other unnaturally"
+  ]
+}

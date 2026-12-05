@@ -1,0 +1,34 @@
+{
+  "grass_center_a": {
+    "horizontal_edge_mean_abs": 3.75,
+    "vertical_edge_mean_abs": 3.6875
+  },
+  "grass_center_b": {
+    "horizontal_edge_mean_abs": 8.34375,
+    "vertical_edge_mean_abs": 4.9375
+  },
+  "dirt_center_a": {
+    "horizontal_edge_mean_abs": 6.0,
+    "vertical_edge_mean_abs": 9.28125
+  },
+  "dirt_center_b": {
+    "horizontal_edge_mean_abs": 7.53125,
+    "vertical_edge_mean_abs": 6.59375
+  },
+  "stone_center_a": {
+    "horizontal_edge_mean_abs": 8.75,
+    "vertical_edge_mean_abs": 7.625
+  },
+  "stone_center_b": {
+    "horizontal_edge_mean_abs": 8.0625,
+    "vertical_edge_mean_abs": 10.40625
+  },
+  "water_center_a": {
+    "horizontal_edge_mean_abs": 7.625,
+    "vertical_edge_mean_abs": 6.21875
+  },
+  "water_center_b": {
+    "horizontal_edge_mean_abs": 6.5625,
+    "vertical_edge_mean_abs": 12.40625
+  }
+}

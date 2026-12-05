@@ -1,0 +1,1474 @@
+{
+  "pack": "山野食记 环境资产库 V4",
+  "tile_base": [
+    32,
+    32
+  ],
+  "view": "fixed elevated top-down 3/4",
+  "lighting": "top-left daylight",
+  "pixel_density_reference": "V3 confirmed buildings",
+  "asset_count": 79,
+  "grass_tiles": [
+    {
+      "id": "grass_tile_01",
+      "file": "B_terrain/grass_tiles_32/grass_tile_01.png",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_tile_02",
+      "file": "B_terrain/grass_tiles_32/grass_tile_02.png",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_tile_03",
+      "file": "B_terrain/grass_tiles_32/grass_tile_03.png",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_tile_04",
+      "file": "B_terrain/grass_tiles_32/grass_tile_04.png",
+      "canvas": [
+        32,
+        32
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "grass_lush",
+      "name_zh": "自然草地",
+      "category": "terrain",
+      "original_file": "B_terrain/original/grass_lush.png",
+      "original_size": [
+        241,
+        204
+      ],
+      "file": "B_terrain/standardized/grass_lush.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        95
+      ]
+    },
+    {
+      "id": "grass_sparse",
+      "name_zh": "疏草变体",
+      "category": "terrain",
+      "original_file": "B_terrain/original/grass_sparse.png",
+      "original_size": [
+        244,
+        208
+      ],
+      "file": "B_terrain/standardized/grass_sparse.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        95
+      ]
+    },
+    {
+      "id": "grass_whiteflowers",
+      "name_zh": "白花草地",
+      "category": "terrain",
+      "original_file": "B_terrain/original/grass_whiteflowers.png",
+      "original_size": [
+        230,
+        198
+      ],
+      "file": "B_terrain/standardized/grass_whiteflowers.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        95
+      ]
+    },
+    {
+      "id": "grass_clover",
+      "name_zh": "苜蓿杂草地",
+      "category": "terrain",
+      "original_file": "B_terrain/original/grass_clover.png",
+      "original_size": [
+        224,
+        196
+      ],
+      "file": "B_terrain/standardized/grass_clover.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        95
+      ]
+    },
+    {
+      "id": "grass_irregular_patch",
+      "name_zh": "不规则草地覆盖",
+      "category": "terrain",
+      "original_file": "B_terrain/original/grass_irregular_patch.png",
+      "original_size": [
+        252,
+        234
+      ],
+      "file": "B_terrain/standardized/grass_irregular_patch.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        95
+      ]
+    },
+    {
+      "id": "dirt_vertical",
+      "name_zh": "泥土路纵向",
+      "category": "terrain",
+      "original_file": "B_terrain/original/dirt_vertical.png",
+      "original_size": [
+        180,
+        266
+      ],
+      "file": "B_terrain/standardized/dirt_vertical.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "dirt_horizontal",
+      "name_zh": "泥土路横向",
+      "category": "terrain",
+      "original_file": "B_terrain/original/dirt_horizontal.png",
+      "original_size": [
+        264,
+        150
+      ],
+      "file": "B_terrain/standardized/dirt_horizontal.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "dirt_curve",
+      "name_zh": "泥土路转角",
+      "category": "terrain",
+      "original_file": "B_terrain/original/dirt_curve.png",
+      "original_size": [
+        238,
+        234
+      ],
+      "file": "B_terrain/standardized/dirt_curve.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "dirt_t",
+      "name_zh": "泥土路T形",
+      "category": "terrain",
+      "original_file": "B_terrain/original/dirt_t.png",
+      "original_size": [
+        258,
+        232
+      ],
+      "file": "B_terrain/standardized/dirt_t.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "dirt_cross",
+      "name_zh": "泥土路十字",
+      "category": "terrain",
+      "original_file": "B_terrain/original/dirt_cross.png",
+      "original_size": [
+        252,
+        255
+      ],
+      "file": "B_terrain/standardized/dirt_cross.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "stone_vertical",
+      "name_zh": "石板路纵向",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stone_vertical.png",
+      "original_size": [
+        196,
+        258
+      ],
+      "file": "B_terrain/standardized/stone_vertical.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "stone_horizontal",
+      "name_zh": "石板路横向",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stone_horizontal.png",
+      "original_size": [
+        275,
+        163
+      ],
+      "file": "B_terrain/standardized/stone_horizontal.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "stone_curve",
+      "name_zh": "石板路转角",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stone_curve.png",
+      "original_size": [
+        239,
+        248
+      ],
+      "file": "B_terrain/standardized/stone_curve.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "stone_plaza",
+      "name_zh": "不规则石板广场",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stone_plaza.png",
+      "original_size": [
+        260,
+        217
+      ],
+      "file": "B_terrain/standardized/stone_plaza.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "stone_to_grass",
+      "name_zh": "石板草地过渡",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stone_to_grass.png",
+      "original_size": [
+        256,
+        197
+      ],
+      "file": "B_terrain/standardized/stone_to_grass.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        127
+      ]
+    },
+    {
+      "id": "edge_grass_dirt",
+      "name_zh": "草地泥土边缘",
+      "category": "terrain",
+      "original_file": "B_terrain/original/edge_grass_dirt.png",
+      "original_size": [
+        257,
+        153
+      ],
+      "file": "B_terrain/standardized/edge_grass_dirt.png",
+      "canvas": [
+        128,
+        112
+      ],
+      "anchor": [
+        64,
+        111
+      ]
+    },
+    {
+      "id": "edge_grass_dirt_inner",
+      "name_zh": "草地泥土内角",
+      "category": "terrain",
+      "original_file": "B_terrain/original/edge_grass_dirt_inner.png",
+      "original_size": [
+        230,
+        216
+      ],
+      "file": "B_terrain/standardized/edge_grass_dirt_inner.png",
+      "canvas": [
+        128,
+        112
+      ],
+      "anchor": [
+        64,
+        111
+      ]
+    },
+    {
+      "id": "edge_grass_stone",
+      "name_zh": "草地石板边缘",
+      "category": "terrain",
+      "original_file": "B_terrain/original/edge_grass_stone.png",
+      "original_size": [
+        252,
+        162
+      ],
+      "file": "B_terrain/standardized/edge_grass_stone.png",
+      "canvas": [
+        128,
+        112
+      ],
+      "anchor": [
+        64,
+        111
+      ]
+    },
+    {
+      "id": "stepping_stones",
+      "name_zh": "踏步石组合",
+      "category": "terrain",
+      "original_file": "B_terrain/original/stepping_stones.png",
+      "original_size": [
+        241,
+        187
+      ],
+      "file": "B_terrain/standardized/stepping_stones.png",
+      "canvas": [
+        128,
+        112
+      ],
+      "anchor": [
+        64,
+        111
+      ]
+    },
+    {
+      "id": "mixed_soil_grass",
+      "name_zh": "土壤草地混合过渡",
+      "category": "terrain",
+      "original_file": "B_terrain/original/mixed_soil_grass.png",
+      "original_size": [
+        256,
+        195
+      ],
+      "file": "B_terrain/standardized/mixed_soil_grass.png",
+      "canvas": [
+        128,
+        112
+      ],
+      "anchor": [
+        64,
+        111
+      ]
+    },
+    {
+      "id": "tree_broad_mature",
+      "name_zh": "阔冠乔木",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/tree_broad_mature.png",
+      "original_size": [
+        275,
+        324
+      ],
+      "file": "B_vegetation/standardized/tree_broad_mature.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ]
+    },
+    {
+      "id": "tree_slender_elm",
+      "name_zh": "高挑榆杨",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/tree_slender_elm.png",
+      "original_size": [
+        161,
+        339
+      ],
+      "file": "B_vegetation/standardized/tree_slender_elm.png",
+      "canvas": [
+        144,
+        224
+      ],
+      "anchor": [
+        72,
+        223
+      ]
+    },
+    {
+      "id": "tree_conifer",
+      "name_zh": "针叶树",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/tree_conifer.png",
+      "original_size": [
+        229,
+        325
+      ],
+      "file": "B_vegetation/standardized/tree_conifer.png",
+      "canvas": [
+        176,
+        224
+      ],
+      "anchor": [
+        88,
+        223
+      ]
+    },
+    {
+      "id": "tree_pink_blossom",
+      "name_zh": "粉花乔木",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/tree_pink_blossom.png",
+      "original_size": [
+        250,
+        298
+      ],
+      "file": "B_vegetation/standardized/tree_pink_blossom.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ]
+    },
+    {
+      "id": "tree_fruit_red",
+      "name_zh": "红果树",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/tree_fruit_red.png",
+      "original_size": [
+        259,
+        293
+      ],
+      "file": "B_vegetation/standardized/tree_fruit_red.png",
+      "canvas": [
+        192,
+        224
+      ],
+      "anchor": [
+        96,
+        223
+      ]
+    },
+    {
+      "id": "shrub_round",
+      "name_zh": "圆冠灌木",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/shrub_round.png",
+      "original_size": [
+        229,
+        196
+      ],
+      "file": "B_vegetation/standardized/shrub_round.png",
+      "canvas": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        143
+      ]
+    },
+    {
+      "id": "shrub_airy",
+      "name_zh": "疏枝灌木",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/shrub_airy.png",
+      "original_size": [
+        218,
+        213
+      ],
+      "file": "B_vegetation/standardized/shrub_airy.png",
+      "canvas": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        143
+      ]
+    },
+    {
+      "id": "shrub_hydrangea",
+      "name_zh": "绣球花灌木",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/shrub_hydrangea.png",
+      "original_size": [
+        249,
+        193
+      ],
+      "file": "B_vegetation/standardized/shrub_hydrangea.png",
+      "canvas": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        143
+      ]
+    },
+    {
+      "id": "shrub_herb",
+      "name_zh": "草药灌丛",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/shrub_herb.png",
+      "original_size": [
+        224,
+        178
+      ],
+      "file": "B_vegetation/standardized/shrub_herb.png",
+      "canvas": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        143
+      ]
+    },
+    {
+      "id": "vine_trellis",
+      "name_zh": "攀援藤架",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/vine_trellis.png",
+      "original_size": [
+        219,
+        214
+      ],
+      "file": "B_vegetation/standardized/vine_trellis.png",
+      "canvas": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        143
+      ]
+    },
+    {
+      "id": "flowers_white",
+      "name_zh": "白色野花",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/flowers_white.png",
+      "original_size": [
+        232,
+        154
+      ],
+      "file": "B_vegetation/standardized/flowers_white.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "flowers_yellow",
+      "name_zh": "黄色野花",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/flowers_yellow.png",
+      "original_size": [
+        222,
+        151
+      ],
+      "file": "B_vegetation/standardized/flowers_yellow.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "flowers_lupine",
+      "name_zh": "紫色羽扇豆",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/flowers_lupine.png",
+      "original_size": [
+        216,
+        177
+      ],
+      "file": "B_vegetation/standardized/flowers_lupine.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "flowers_pink_mixed",
+      "name_zh": "粉色混合花丛",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/flowers_pink_mixed.png",
+      "original_size": [
+        249,
+        161
+      ],
+      "file": "B_vegetation/standardized/flowers_pink_mixed.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "grass_ornamental",
+      "name_zh": "观赏草",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/grass_ornamental.png",
+      "original_size": [
+        229,
+        185
+      ],
+      "file": "B_vegetation/standardized/grass_ornamental.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "rock_broad_warm",
+      "name_zh": "暖灰巨石",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/rock_broad_warm.png",
+      "original_size": [
+        236,
+        153
+      ],
+      "file": "B_vegetation/standardized/rock_broad_warm.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "rock_tall_cool",
+      "name_zh": "冷灰立岩",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/rock_tall_cool.png",
+      "original_size": [
+        199,
+        176
+      ],
+      "file": "B_vegetation/standardized/rock_tall_cool.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "rock_cluster",
+      "name_zh": "岩石组合",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/rock_cluster.png",
+      "original_size": [
+        231,
+        134
+      ],
+      "file": "B_vegetation/standardized/rock_cluster.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "rock_mossy",
+      "name_zh": "苔藓岩石",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/rock_mossy.png",
+      "original_size": [
+        224,
+        126
+      ],
+      "file": "B_vegetation/standardized/rock_mossy.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "rock_pebbles",
+      "name_zh": "碎石草簇",
+      "category": "vegetation",
+      "original_file": "B_vegetation/original/rock_pebbles.png",
+      "original_size": [
+        210,
+        102
+      ],
+      "file": "B_vegetation/standardized/rock_pebbles.png",
+      "canvas": [
+        128,
+        104
+      ],
+      "anchor": [
+        64,
+        103
+      ]
+    },
+    {
+      "id": "water_calm",
+      "name_zh": "平静水面",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/water_calm.png",
+      "original_size": [
+        255,
+        187
+      ],
+      "file": "B_water_cliff/standardized/water_calm.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "water_flow",
+      "name_zh": "流动水面",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/water_flow.png",
+      "original_size": [
+        249,
+        182
+      ],
+      "file": "B_water_cliff/standardized/water_flow.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "bank_natural_straight",
+      "name_zh": "自然河岸直段",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/bank_natural_straight.png",
+      "original_size": [
+        248,
+        182
+      ],
+      "file": "B_water_cliff/standardized/bank_natural_straight.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "bank_natural_outer",
+      "name_zh": "自然河岸外角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/bank_natural_outer.png",
+      "original_size": [
+        248,
+        235
+      ],
+      "file": "B_water_cliff/standardized/bank_natural_outer.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "bank_natural_inner",
+      "name_zh": "自然河岸内角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/bank_natural_inner.png",
+      "original_size": [
+        264,
+        208
+      ],
+      "file": "B_water_cliff/standardized/bank_natural_inner.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "bank_rock_straight",
+      "name_zh": "岩石河岸直段",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/bank_rock_straight.png",
+      "original_size": [
+        259,
+        195
+      ],
+      "file": "B_water_cliff/standardized/bank_rock_straight.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "bank_rock_curve",
+      "name_zh": "岩石河岸转角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/bank_rock_curve.png",
+      "original_size": [
+        253,
+        222
+      ],
+      "file": "B_water_cliff/standardized/bank_rock_curve.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "waterfall_lip",
+      "name_zh": "瀑布上缘",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/waterfall_lip.png",
+      "original_size": [
+        261,
+        164
+      ],
+      "file": "B_water_cliff/standardized/waterfall_lip.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "waterfall_body",
+      "name_zh": "瀑布主体",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/waterfall_body.png",
+      "original_size": [
+        245,
+        192
+      ],
+      "file": "B_water_cliff/standardized/waterfall_body.png",
+      "canvas": [
+        160,
+        192
+      ],
+      "anchor": [
+        80,
+        191
+      ]
+    },
+    {
+      "id": "waterfall_base",
+      "name_zh": "瀑布落水区",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/waterfall_base.png",
+      "original_size": [
+        262,
+        194
+      ],
+      "file": "B_water_cliff/standardized/waterfall_base.png",
+      "canvas": [
+        192,
+        144
+      ],
+      "anchor": [
+        96,
+        143
+      ]
+    },
+    {
+      "id": "cliff_straight",
+      "name_zh": "悬崖直段",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/cliff_straight.png",
+      "original_size": [
+        258,
+        182
+      ],
+      "file": "B_water_cliff/standardized/cliff_straight.png",
+      "canvas": [
+        192,
+        176
+      ],
+      "anchor": [
+        96,
+        175
+      ]
+    },
+    {
+      "id": "cliff_outer",
+      "name_zh": "悬崖外角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/cliff_outer.png",
+      "original_size": [
+        194,
+        237
+      ],
+      "file": "B_water_cliff/standardized/cliff_outer.png",
+      "canvas": [
+        192,
+        176
+      ],
+      "anchor": [
+        96,
+        175
+      ]
+    },
+    {
+      "id": "cliff_inner",
+      "name_zh": "悬崖内角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/cliff_inner.png",
+      "original_size": [
+        264,
+        209
+      ],
+      "file": "B_water_cliff/standardized/cliff_inner.png",
+      "canvas": [
+        192,
+        176
+      ],
+      "anchor": [
+        96,
+        175
+      ]
+    },
+    {
+      "id": "cliff_two_level",
+      "name_zh": "双层崖壁",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/cliff_two_level.png",
+      "original_size": [
+        251,
+        253
+      ],
+      "file": "B_water_cliff/standardized/cliff_two_level.png",
+      "canvas": [
+        192,
+        176
+      ],
+      "anchor": [
+        96,
+        175
+      ]
+    },
+    {
+      "id": "cliff_end",
+      "name_zh": "崖壁端头",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/cliff_end.png",
+      "original_size": [
+        205,
+        226
+      ],
+      "file": "B_water_cliff/standardized/cliff_end.png",
+      "canvas": [
+        192,
+        176
+      ],
+      "anchor": [
+        96,
+        175
+      ]
+    },
+    {
+      "id": "stairs_cliff_wide",
+      "name_zh": "宽石阶",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/stairs_cliff_wide.png",
+      "original_size": [
+        267,
+        231
+      ],
+      "file": "B_water_cliff/standardized/stairs_cliff_wide.png",
+      "canvas": [
+        176,
+        160
+      ],
+      "anchor": [
+        88,
+        159
+      ]
+    },
+    {
+      "id": "stairs_rustic",
+      "name_zh": "自然石阶",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/stairs_rustic.png",
+      "original_size": [
+        239,
+        217
+      ],
+      "file": "B_water_cliff/standardized/stairs_rustic.png",
+      "canvas": [
+        176,
+        160
+      ],
+      "anchor": [
+        88,
+        159
+      ]
+    },
+    {
+      "id": "retaining_straight",
+      "name_zh": "挡土墙直段",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/retaining_straight.png",
+      "original_size": [
+        262,
+        169
+      ],
+      "file": "B_water_cliff/standardized/retaining_straight.png",
+      "canvas": [
+        176,
+        160
+      ],
+      "anchor": [
+        88,
+        159
+      ]
+    },
+    {
+      "id": "retaining_corner",
+      "name_zh": "挡土墙转角",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/retaining_corner.png",
+      "original_size": [
+        250,
+        189
+      ],
+      "file": "B_water_cliff/standardized/retaining_corner.png",
+      "canvas": [
+        176,
+        160
+      ],
+      "anchor": [
+        88,
+        159
+      ]
+    },
+    {
+      "id": "earth_ledge",
+      "name_zh": "草土地台",
+      "category": "water_cliff",
+      "original_file": "B_water_cliff/original/earth_ledge.png",
+      "original_size": [
+        264,
+        185
+      ],
+      "file": "B_water_cliff/standardized/earth_ledge.png",
+      "canvas": [
+        176,
+        160
+      ],
+      "anchor": [
+        88,
+        159
+      ]
+    },
+    {
+      "id": "bridge_wood",
+      "name_zh": "木桥",
+      "category": "facilities",
+      "original_file": "B_facilities/original/bridge_wood.png",
+      "original_size": [
+        308,
+        249
+      ],
+      "file": "B_facilities/standardized/bridge_wood.png",
+      "canvas": [
+        224,
+        160
+      ],
+      "anchor": [
+        112,
+        159
+      ]
+    },
+    {
+      "id": "bridge_stone",
+      "name_zh": "石桥",
+      "category": "facilities",
+      "original_file": "B_facilities/original/bridge_stone.png",
+      "original_size": [
+        290,
+        240
+      ],
+      "file": "B_facilities/standardized/bridge_stone.png",
+      "canvas": [
+        224,
+        160
+      ],
+      "anchor": [
+        112,
+        159
+      ]
+    },
+    {
+      "id": "platform_small",
+      "name_zh": "小型滨水平台",
+      "category": "facilities",
+      "original_file": "B_facilities/original/platform_small.png",
+      "original_size": [
+        263,
+        227
+      ],
+      "file": "B_facilities/standardized/platform_small.png",
+      "canvas": [
+        224,
+        160
+      ],
+      "anchor": [
+        112,
+        159
+      ]
+    },
+    {
+      "id": "platform_l",
+      "name_zh": "L形滨水平台",
+      "category": "facilities",
+      "original_file": "B_facilities/original/platform_l.png",
+      "original_size": [
+        310,
+        254
+      ],
+      "file": "B_facilities/standardized/platform_l.png",
+      "canvas": [
+        224,
+        160
+      ],
+      "anchor": [
+        112,
+        159
+      ]
+    },
+    {
+      "id": "crossing_plank",
+      "name_zh": "简易木板桥",
+      "category": "facilities",
+      "original_file": "B_facilities/original/crossing_plank.png",
+      "original_size": [
+        292,
+        184
+      ],
+      "file": "B_facilities/standardized/crossing_plank.png",
+      "canvas": [
+        224,
+        160
+      ],
+      "anchor": [
+        112,
+        159
+      ]
+    },
+    {
+      "id": "fountain_round",
+      "name_zh": "圆形喷泉",
+      "category": "facilities",
+      "original_file": "B_facilities/original/fountain_round.png",
+      "original_size": [
+        298,
+        238
+      ],
+      "file": "B_facilities/standardized/fountain_round.png",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        159
+      ]
+    },
+    {
+      "id": "flowerbed_formal",
+      "name_zh": "规整花坛",
+      "category": "facilities",
+      "original_file": "B_facilities/original/flowerbed_formal.png",
+      "original_size": [
+        283,
+        213
+      ],
+      "file": "B_facilities/standardized/flowerbed_formal.png",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        159
+      ]
+    },
+    {
+      "id": "flowerbed_cottage",
+      "name_zh": "自然花坛",
+      "category": "facilities",
+      "original_file": "B_facilities/original/flowerbed_cottage.png",
+      "original_size": [
+        276,
+        195
+      ],
+      "file": "B_facilities/standardized/flowerbed_cottage.png",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        159
+      ]
+    },
+    {
+      "id": "bench_wood",
+      "name_zh": "木质长椅",
+      "category": "facilities",
+      "original_file": "B_facilities/original/bench_wood.png",
+      "original_size": [
+        295,
+        196
+      ],
+      "file": "B_facilities/standardized/bench_wood.png",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        159
+      ]
+    },
+    {
+      "id": "lamp_village",
+      "name_zh": "村镇路灯",
+      "category": "facilities",
+      "original_file": "B_facilities/original/lamp_village.png",
+      "original_size": [
+        217,
+        268
+      ],
+      "file": "B_facilities/standardized/lamp_village.png",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        159
+      ]
+    },
+    {
+      "id": "fence_straight",
+      "name_zh": "木围栏直段",
+      "category": "facilities",
+      "original_file": "B_facilities/original/fence_straight.png",
+      "original_size": [
+        287,
+        152
+      ],
+      "file": "B_facilities/standardized/fence_straight.png",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        159
+      ]
+    },
+    {
+      "id": "fence_gate",
+      "name_zh": "木围栏转角门",
+      "category": "facilities",
+      "original_file": "B_facilities/original/fence_gate.png",
+      "original_size": [
+        299,
+        208
+      ],
+      "file": "B_facilities/standardized/fence_gate.png",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        159
+      ]
+    },
+    {
+      "id": "railing_stonewood",
+      "name_zh": "石木栏杆",
+      "category": "facilities",
+      "original_file": "B_facilities/original/railing_stonewood.png",
+      "original_size": [
+        288,
+        175
+      ],
+      "file": "B_facilities/standardized/railing_stonewood.png",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        159
+      ]
+    },
+    {
+      "id": "gazebo_timber",
+      "name_zh": "木结构凉亭",
+      "category": "facilities",
+      "original_file": "B_facilities/original/gazebo_timber.png",
+      "original_size": [
+        292,
+        274
+      ],
+      "file": "B_facilities/standardized/gazebo_timber.png",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        191
+      ]
+    },
+    {
+      "id": "pergola_vine",
+      "name_zh": "藤蔓花架",
+      "category": "facilities",
+      "original_file": "B_facilities/original/pergola_vine.png",
+      "original_size": [
+        305,
+        261
+      ],
+      "file": "B_facilities/standardized/pergola_vine.png",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        191
+      ]
+    }
+  ],
+  "scene_note": "C scene is deterministically assembled from exported environment sprites, confirmed V3 buildings and a 48x64 player frame.",
+  "scale_note": "V1/V2 assets remain test legacy; V3 building density and V4 environment density form the forward baseline."
+}

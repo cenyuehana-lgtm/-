@@ -1,0 +1,73 @@
+{
+  "version": "V2",
+  "asset_library": "V5 tree_asset_v5",
+  "general": {
+    "minimum_path_clearance_px": 48,
+    "minimum_main_entrance_clearance_px": 96,
+    "placement_anchor": "bottom-center",
+    "collision": "use V5 trunk_collision only; canopy remains non-colliding",
+    "occlusion": "dynamic y-sort using bottom anchor; canopy_occlusion may cover characters behind trunk",
+    "state_policy": "settlement trees may use leafy/flowering/ripe state by location; no runtime season logic in this build"
+  },
+  "zones": {
+    "residential_courtyard": {
+      "species": [
+        "magnolia",
+        "osmanthus",
+        "cherry",
+        "peach",
+        "persimmon"
+      ],
+      "density": "medium",
+      "pattern": "small clusters and single courtyard accents"
+    },
+    "civic_landscape": {
+      "species": [
+        "ginkgo",
+        "red_maple",
+        "white_birch",
+        "chinese_parasol",
+        "oak"
+      ],
+      "density": "low-medium",
+      "pattern": "landmark singles, symmetric only near formal plaza edges"
+    },
+    "warm_orchard_edge": {
+      "species": [
+        "orange",
+        "lemon",
+        "mandarin",
+        "pear",
+        "peach",
+        "cherry"
+      ],
+      "density": "medium-high",
+      "pattern": "loose rows with irregular spacing"
+    },
+    "wet_riverbank": {
+      "species": [
+        "weeping_willow"
+      ],
+      "density": "low",
+      "pattern": "isolated water-contact accents"
+    },
+    "mountain_wild_edge": {
+      "species": [
+        "chestnut",
+        "walnut",
+        "oak"
+      ],
+      "density": "medium",
+      "pattern": "asymmetric clusters at transition boundary"
+    },
+    "reserved_later_regions": {
+      "species": [
+        "fig",
+        "olive",
+        "pomegranate"
+      ],
+      "density": "not placed in current slice",
+      "pattern": "specialty courtyards or later climates"
+    }
+  }
+}
